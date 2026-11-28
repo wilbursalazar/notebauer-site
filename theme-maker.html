@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theme Maker — notebauer</title>
+<meta name="description" content="Design a notebauer theme with a live preview, check that it's readable, and share it in the Library.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fcf6ec">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="notebauer home">
+      <img src="images/brand/logo.svg" width="114" height="32" alt="notebauer"></a>
+    <nav class="nav">
+      <a class="hide-sm" href="./#features">Features</a>
+      <a href="docs.html">Guide</a>
+      <a href="library.html" aria-current="page">Library</a>
+    </nav>
+    <span class="btn small soon" aria-disabled="true">Coming soon</span>
+  </div>
+</header>
+
+<main>
+<section class="lib-hero compact">
+  <div class="wrap">
+    <div class="kicker"><a href="library.html">Library</a> · Theme Maker</div>
+    <h1>Make a theme.</h1>
+    <p class="lede">Pick your colours and watch notebauer change. When it reads well, download it or share it in the Library.</p>
+  </div>
+</section>
+
+<section class="tm">
+  <div class="wrap tm-grid">
+    <form class="tm-form" id="form" autocomplete="off" onsubmit="return false">
+      <fieldset>
+        <legend>Start from</legend>
+        <div class="tm-row">
+          <select id="start" aria-label="Start from a Library theme"><option value="">A Library theme…</option></select>
+          <label class="text-link tm-file">Open a file…<input type="file" id="file" accept=".notebauer-theme,application/json" hidden></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>About it</legend>
+        <label>Name <input id="name" maxlength="40" required></label>
+        <label>Your name <input id="author" maxlength="60" required></label>
+        <label>Description <input id="description" maxlength="200" placeholder="Warm paper with olive links"></label>
+        <div class="tm-two">
+          <label>Id <input id="id" maxlength="40" pattern="[a-z][a-z0-9-]{1,39}" spellcheck="false"></label>
+          <label>Version <input id="version" value="1.0.0" spellcheck="false"></label>
+        </div>
+        <div class="tm-two">
+          <label>Light or dark
+            <select id="appearance"><option value="light">Light</option><option value="dark">Dark</option></select></label>
+          <label>Licence
+            <select id="license">
+              <option value="CC-BY-4.0">CC BY 4.0: free to use, credit you</option>
+              <option value="CC0-1.0">CC0: free to use, no credit needed</option>
+              <option value="CC-BY-SA-4.0">CC BY-SA 4.0: credit you, share alike</option>
+              <option value="MIT">MIT</option>
+            </select></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Colours</legend>
+        <div id="colors"></div>
+        <p class="fineprint">Optional colours fall back to notebauer’s defaults when they’re off.</p>
+      </fieldset>
+    </form>
+
+    <div class="tm-side">
+      <div class="tm-sticky">
+        <div id="preview"></div>
+        <table class="tm-contrast" aria-label="Readability">
+          <tbody id="contrast"></tbody>
+        </table>
+        <ul class="tm-problems" id="problems" aria-live="polite"></ul>
+        <div class="tm-actions">
+          <a class="btn" id="submit" href="#" target="_blank" rel="noopener">Submit to the Library</a>
+          <button type="button" class="btn ghost" id="download">Download file</button>
+        </div>
+        <p class="fineprint">Submitting opens GitHub with your theme filled in; you need a free GitHub account. To try it first, download the file and choose <em>Settings ▸ Themes ▸ Install from File…</em> in notebauer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>notebauer · MIT License</span>
+    <nav>
+      <a href="docs.html">Guide</a>
+      <a href="library.html">Library</a>
+      <span>Coming soon for Mac</span>
+    </nav>
+  </div>
+</footer>
+
+<script src="library-core.js?v=2"></script>
+<script>
+  const h = document.querySelector('.site-header');
+  const onScroll = () => h.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const $ = id => document.getElementById(id);
+  const LABELS = {
+    background: ['Background', 'The page, top left'],
+    gradientEnd: ['Background, bottom right', 'The page eases into this'],
+    text: ['Text', ''],
+    accent: ['Accent', 'Links, buttons, the cursor'],
+    onAccent: ['Text on the accent', 'The Print button’s label'],
+    sidebar: ['Sidebar', 'Optional'],
+    heading: ['Headings', 'Optional'],
+    symbols: ['Markdown marks', 'Optional: # and ** on the line you’re editing'],
+    selection: ['Selected text', 'Optional'],
+  };
+  const START = {
+    format: 1, id: 'my-theme', name: 'My Theme', author: '', description: '', version: '1.0.0', license: 'CC-BY-4.0', appearance: 'light',
+    colors: { background: '#F3F0E6', gradientEnd: '#ECE7DA', text: '#2E2D22', accent: '#5F6A1E', onAccent: '#F7F5EE' },
+  };
+  let theme = structuredClone(START), idEdited = false, library = [];
+
+  // Colour rows: a picker, its hex value, and (for optional ones) an on/off switch.
+  const colorBox = $('colors');
+  [...NB.REQUIRED, ...NB.OPTIONAL].forEach(key => {
+    const optional = NB.OPTIONAL.includes(key);
+    const row = document.createElement('div');
+    row.className = 'tm-color';
+    row.innerHTML = `
+      ${optional ? `<input type="checkbox" id="use-${key}" aria-label="Use a ${LABELS[key][0].toLowerCase()} colour">` : '<span class="tm-pad"></span>'}
+      <input type="color" id="pick-${key}" aria-label="${LABELS[key][0]}">
+      <label for="hex-${key}"><span>${LABELS[key][0]}</span><small>${LABELS[key][1]}</small></label>
+      <input id="hex-${key}" class="tm-hex" maxlength="7" spellcheck="false" aria-label="${LABELS[key][0]} hex value">`;
+    colorBox.appendChild(row);
+    const pick = row.querySelector('input[type=color]'), hex = row.querySelector('.tm-hex'), use = row.querySelector('input[type=checkbox]');
+    pick.addEventListener('input', () => { theme.colors[key] = pick.value.toUpperCase(); if (use) use.checked = true; render(); });
+    hex.addEventListener('input', () => {
+      let v = hex.value.trim(); if (v && v[0] !== '#') v = '#' + v;
+      if (/^#[0-9A-Fa-f]{6}$/.test(v)) { theme.colors[key] = v.toUpperCase(); if (use) use.checked = true; render(false); }
+    });
+    use?.addEventListener('change', () => {
+      if (use.checked) theme.colors[key] = theme.colors[key] || pick.value.toUpperCase(); else delete theme.colors[key];
+      render();
+    });
+  });
+
+  const slug = s => s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').replace(/^[^a-z]+/, '').slice(0, 40);
+  for (const key of ['name', 'author', 'description', 'version', 'appearance', 'license', 'id']) {
+    $(key).addEventListener('input', () => {
+      theme[key] = $(key).value;
+      if (key === 'id') idEdited = true;
+      if (key === 'name' && !idEdited) { theme.id = slug(theme.name) || 'my-theme'; $('id').value = theme.id; }
+      render(false);
+    });
+  }
+
+  function load(t, remix) {
+    theme = structuredClone(t);
+    theme.colors = { ...t.colors };
+    if (remix) { theme.id = 'my-' + t.id; theme.name = 'My ' + t.name; theme.author = ''; theme.version = '1.0.0'; theme.license = 'CC-BY-4.0'; idEdited = false; }
+    for (const key of ['name', 'author', 'description', 'version', 'appearance', 'license', 'id']) $(key).value = theme[key] || '';
+    render();
+  }
+
+  function render(syncFields = true) {
+    if (syncFields) {
+      [...NB.REQUIRED, ...NB.OPTIONAL].forEach(key => {
+        const v = theme.colors[key], use = $('use-' + key);
+        if (use) use.checked = !!v;
+        const fallback = theme.appearance === 'dark' ? '#333333' : '#DDDDDD';
+        $('pick-' + key).value = (v || fallback).toLowerCase();
+        $('hex-' + key).value = v || '';
+        $('hex-' + key).placeholder = v ? '' : 'default';
+      });
+    }
+    $('preview').replaceChildren(NB.preview(theme, { large: true }));
+    const c = theme.colors, hv = NB.hexValue;
+    const pairs = [['Text on background', c.text, c.background, 4.5], ['Accent on background', c.accent, c.background, 3],
+                   ['Text on accent', c.onAccent, c.accent, 3]];
+    if (c.heading) pairs.push(['Headings on background', c.heading, c.background, 4.5]);
+    $('contrast').innerHTML = pairs.map(([label, a, b, need]) => {
+      const ratio = hv(a) !== null && hv(b) !== null ? NB.contrast(hv(a), hv(b)) : 0;
+      const ok = ratio >= need;
+      return `<tr class="${ok ? 'ok' : 'bad'}"><th scope="row">${label}</th><td>${ratio.toFixed(1)}</td><td>${ok ? '✓ readable' : `needs ${need}`}</td></tr>`;
+    }).join('');
+    const found = NB.problems(theme);
+    $('problems').innerHTML = found.map(p => `<li>${NB.esc(p)}</li>`).join('');
+    const submit = $('submit');
+    if (found.length) { submit.removeAttribute('href'); submit.classList.add('disabled'); submit.setAttribute('aria-disabled', 'true'); }
+    else { submit.href = NB.submitURL(theme); submit.classList.remove('disabled'); submit.removeAttribute('aria-disabled'); }
+  }
+
+  $('download').addEventListener('click', () => {
+    const blob = new Blob([NB.fileText(theme)], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${theme.id || 'theme'}.notebauer-theme`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+
+  $('file').addEventListener('change', async () => {
+    const file = $('file').files[0];
+    if (!file) return;
+    try {
+      const t = JSON.parse(await file.text());
+      if (!t || typeof t.colors !== 'object') throw new Error('not a theme');
+      idEdited = true;
+      load({ ...START, ...t, colors: { ...t.colors } }, false);
+    } catch { alert('That file isn’t a notebauer theme.'); }
+    $('file').value = '';
+  });
+
+  $('start').addEventListener('change', () => {
+    const entry = library.find(e => e.theme.id === $('start').value);
+    if (entry) load(entry.theme, true);
+    $('start').value = '';
+  });
+
+  load(START, false);
+  NB.catalog().then(catalog => {
+    library = catalog.themes || [];
+    $('start').insertAdjacentHTML('beforeend', library.map(e => `<option value="${NB.esc(e.theme.id)}">${NB.esc(e.theme.name)} (${e.theme.appearance})</option>`).join(''));
+    const from = new URLSearchParams(location.search).get('from');
+    const entry = library.find(e => e.theme.id === from);
+    if (entry) load(entry.theme, true);
+  }).catch(() => { $('start').disabled = true; });
+</script>
+</body>
+</html>

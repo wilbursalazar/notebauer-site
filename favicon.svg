@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 112" role="img" aria-label="Notebauer stacked-card mark">
+  <title>Notebauer stacked-card mark</title>
+  <path fill="#442B3F" d="M29 12Q29 2 40 2H106Q117 2 117 13V75Q117 86 108 87V26Q108 13 96 13H29Z"/>
+  <rect x="2" y="19" width="99" height="91" rx="11" fill="#442B3F"/>
+  <path fill="#FCF6EC" d="M22 32Q22 31 24 31H40L72 68V33Q72 31 74 31H89Q91 31 91 33V96Q91 98 89 98H73L41 61V96Q41 98 39 98H24Q22 98 22 96Z"/>
+</svg>

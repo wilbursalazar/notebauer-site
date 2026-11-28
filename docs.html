@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide — notebauer</title>
+<meta name="description" content="How to use notebauer: vaults, capturing and citing, addresses and links, boards and Exposition, printing 3×5 cards, and math and diagrams.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#fcf6ec">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="notebauer home">
+      <img src="images/brand/logo.svg" width="114" height="32" alt="notebauer"></a>
+    <nav class="nav">
+      <a class="hide-sm" href="./#how">How it works</a>
+      <a class="hide-sm" href="./#print">Printing</a>
+      <a href="docs.html" aria-current="page">Guide</a>
+      <a href="library.html">Library</a>
+    </nav>
+    <span class="btn small soon" aria-disabled="true">Coming soon</span>
+  </div>
+</header>
+
+<main>
+<div class="docs-hero">
+  <div class="wrap">
+    <div class="kicker">Guide</div>
+    <h1>Using notebauer</h1>
+    <p>Everything from your first card to a printed stack, in about ten minutes of reading.</p>
+  </div>
+</div>
+
+<div class="wrap docs">
+  <aside class="toc">
+    <p>On this page</p>
+    <ol>
+      <li><a href="#install">Install</a></li>
+      <li><a href="#vault">Start with a vault</a></li>
+      <li><a href="#capture">Capture and cite</a></li>
+      <li><a href="#link">Link, branch, and find</a></li>
+      <li><a href="#arrange">Arrange and draft</a></li>
+      <li><a href="#print">Print cards or PDFs</a></li>
+      <li><a href="#math">Math and diagrams</a></li>
+      <li><a href="#appearance">Appearance and files</a></li>
+      <li><a href="#reading">Further reading</a></li>
+    </ol>
+    <div class="dl"><span class="btn small soon" aria-disabled="true">Coming soon for Mac</span></div>
+  </aside>
+
+  <article class="prose">
+
+    <section id="install">
+      <h2><span class="n">1</span>Install</h2>
+      <ol>
+        <li>Download notebauer (coming soon) and unzip it. Move the app to your Applications folder.</li>
+        <li>Open it. If macOS blocks the first launch, go to <strong>System Settings → Privacy &amp; Security</strong> and choose <strong>Open Anyway</strong>. This happens once: the app is free and ad-hoc signed rather than registered with Apple.</li>
+      </ol>
+      <p>notebauer needs macOS 13 or later and runs natively on Apple silicon and Intel Macs.</p>
+    </section>
+
+    <section id="vault">
+      <h2><span class="n">2</span>Start with a vault</h2>
+      <p>A vault is simply a folder of Markdown notes. On first launch, notebauer creates one at <code>~/Documents/Notebauer</code>. To use a folder you already have, including an Obsidian vault, choose <strong>File → Choose Notes Folder…</strong></p>
+      <p>Cards use ordinary Markdown filenames. A card that’s named automatically follows its title, and notebauer updates incoming links when it renames the file. A filename you choose yourself with <strong>Save As</strong> or <strong>Rename File</strong> stays fixed when the title changes.</p>
+      <div class="note"><p>Want notebauer to sort an existing vault into its card-type folders? <strong>File → Organize Vault into Notebauer Folders</strong> previews every move, makes a ZIP backup first, and updates links.</p></div>
+    </section>
+
+    <section id="capture">
+      <h2><span class="n">3</span>Capture and cite</h2>
+      <p>There are four kinds of card:</p>
+      <table>
+        <thead><tr><th>Card</th><th>When to use it</th></tr></thead>
+        <tbody>
+          <tr><td>Quick</td><td>Catch an idea before it disappears. Promote it to Research or Zettel when you develop it.</td></tr>
+          <tr><td>Research</td><td>Record a passage or paraphrase, its source, and your response. The source can be a bibliography card, a manual citation, or a Zotero citation.</td></tr>
+          <tr><td>Zettel</td><td>Develop one idea at a time. The card has a numbered address and can link to ideas anywhere in the vault.</td></tr>
+          <tr><td>Bibliography</td><td>Keep a source’s details on a card. The Bibliography view also collects citations already used across the vault.</td></tr>
+        </tbody>
+      </table>
+      <ul>
+        <li><kbd>⌘N</kbd> starts a card of the default type (set it in <strong>Settings → Cards</strong>). <strong>Quick Capture</strong> opens from any app with <kbd>⌃⌥Space</kbd> while notebauer is running; you can change the shortcut in Settings.</li>
+        <li><strong>Live</strong> mode styles the Markdown as you type. <strong>Source</strong> shows the text exactly as stored. Select text for a toolbar with formatting, links, math and citations.</li>
+        <li>In the PDF or EPUB reader, select a passage and choose <strong>Make Card</strong>.</li>
+        <li>For Zotero sources, <strong>Cite Zotero Source…</strong> adds a source with a page number. Click the source chip to edit the page or open the item in Zotero.</li>
+      </ul>
+      <div class="pair">
+        <div class="pc-flat"><img src="images/card-eco-reading.png" width="1000" height="600" loading="lazy" alt="A research card about reading cards, with a paraphrase, source and response"></div>
+        <div class="pc-flat"><img src="images/card-commonplace-themes.png" width="1000" height="600" loading="lazy" alt="Themes sort the box, a card with three illustrated theme labels"></div>
+      </div>
+
+      <h3>Browser clipper</h3>
+      <p>Open notebauer once so macOS knows how to hand it clips. Then select text on a web page and use the <strong>Notebauer Research Clipper</strong>. notebauer opens the clip for you to review, and can save a PDF copy of the page in the vault’s Attachments folder.</p>
+      <ul>
+        <li><strong>Chrome:</strong> open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, and load the Chrome extension folder with <strong>Load unpacked</strong>.</li>
+        <li><strong>LibreWolf:</strong> download the clipper add-on (it will come with the app), open <code>about:addons</code>, and choose <strong>Install Add-on From File…</strong> from the gear menu. LibreWolf must allow unsigned extensions.</li>
+        <li><strong>Firefox:</strong> to try it, open <code>about:debugging</code>, choose <strong>This Firefox → Load Temporary Add-on</strong>, and select the extension’s <code>manifest.json</code>.</li>
+      </ul>
+    </section>
+
+    <section id="link">
+      <h2><span class="n">4</span>Link, branch, and find</h2>
+      <ul>
+        <li>Type <code>[[</code> to link to another card, and <kbd>⌘</kbd>-click a link to open it. Linking to a title that doesn’t exist yet can create a Quick card for it. See what points to a card under <strong>Backlinks</strong>.</li>
+        <li><strong>Continue</strong> files the next card in the same sequence, such as <code>21/1 → 21/2</code>. <strong>Branch</strong> goes one level deeper, such as <code>21/1 → 21/1a</code>. Browse the whole order with <strong>Card → Numbered Tree</strong>.</li>
+        <li><strong>Quick Open</strong> (<kbd>⌘K</kbd>) finds cards by title, address or text. <strong>Open Beside</strong> in a tab’s context menu keeps two cards visible and editable.</li>
+        <li>Right-click a card and choose <strong>Add to Index…</strong> to file it under a subject. The Index can print subject cards too.</li>
+        <li>Turn on <strong>Themes</strong> in Settings to use each card’s first tag as its theme, which can also print as a small label in the corner.</li>
+      </ul>
+    </section>
+
+    <section id="arrange">
+      <h2><span class="n">5</span>Arrange and draft</h2>
+      <h3>Boards</h3>
+      <ul>
+        <li>Open <strong>Library → Boards</strong>. <strong>Freeform</strong> lets you move cards around and group them into piles; <strong>Tree</strong> follows numbered Zettel branches.</li>
+        <li>Right-click a folder and choose <strong>Open Folder as Board</strong> to lay out everything in it, including subfolders.</li>
+        <li>A board only arranges references to your cards. Deleting a board removes the arrangement and keeps every card.</li>
+      </ul>
+      <h3>Exposition</h3>
+      <ul>
+        <li>Choose <strong>Workspaces → Exposition</strong> to start a manuscript. Its first line names the file. Each manuscript is its own Markdown file in <code>Workspaces/Exposition</code>.</li>
+        <li>Drop a card, folder or stack onto an outline heading to attach supporting cards to that section. Use <strong>References</strong> to open files beside the draft.</li>
+        <li>For finished output, choose <strong>Print or Save PDF…</strong> from the manuscript’s actions.</li>
+        <li><strong>Convert to Exposition</strong> turns a card into a manuscript (moving the file). To keep a card in the slip box and use it as evidence instead, add it to a section’s stack.</li>
+      </ul>
+      <h3>Other workspaces</h3>
+      <p><strong>Debate</strong> connects cases, evidence, objections and replies. <strong>Habit Tracker</strong> and <strong>To-Do List</strong> make print-ready working cards.</p>
+      <div class="window" style="margin-top:24px"><img src="images/app-exposition.jpg" width="1250" height="700" loading="lazy" alt="Exposition showing a manuscript beside an open reference card"></div>
+    </section>
+
+    <section id="print">
+      <h2><span class="n">6</span>Print cards or export PDFs</h2>
+      <ol>
+        <li>Switch the preview to <strong>Index Card</strong> and choose landscape or portrait. Set the type size and pick <strong>Black only</strong> or <strong>Color</strong>.</li>
+        <li><strong>Print</strong> or <strong>Save PDF</strong> outputs the current card. Long cards continue onto more cards. Choose <strong>Document</strong> instead for letter-size or other full-page output.</li>
+        <li>To print a batch, select several cards, print a folder, right-click a Zettel for <strong>Print Card and Its Branch</strong>, or open <strong>Unprinted</strong> for everything new or changed since your last print.</li>
+      </ol>
+      <div class="note"><p>Printing on index stock: in the print dialog, choose a 3 × 5-inch paper size and set the scale to <strong>100%</strong>.</p></div>
+      <p>With link numbers turned on, a link prints with the linked card’s address beside it, like <span class="linknum">Fixed addresses (1/1)</span>. <strong>Black only</strong> renders images in grayscale and plots in black and gray; <strong>Color</strong> keeps colored figures. Themes and the Index help you sort the cards once they’re on paper.</p>
+    </section>
+
+    <section id="math">
+      <h2><span class="n">7</span>Math and diagrams</h2>
+      <p>Use <code>$…$</code> for inline math and <code>$$…$$</code> for display math. Write it in Typst syntax, like <code>frac(a, b)</code>, or with LaTeX commands, like <code>\frac{a}{b}</code>. The bundled Physica package adds notation such as <code>pdv(f, t)</code> and <code>braket(psi, phi)</code>.</p>
+      <p>A fenced <code>typst</code> code block can draw CeTZ drawings, CeTZ-Plot charts and Fletcher diagrams, all offline.</p>
+      <p>Prefer a form? Choose <strong>Card → Insert or Edit Diagram</strong> for a flowchart, timeline, Cartesian plane or Venn diagram. Put the cursor in an existing diagram to edit it through the same form.</p>
+      <div class="pair">
+        <div class="pc-flat"><img src="images/math-bloch.png" width="898" height="538" loading="lazy" alt="The Bloch sphere with a qubit state vector, state kets and Pauli matrices"></div>
+        <div class="pc-flat"><img src="images/math-saddle.png" width="898" height="538" loading="lazy" alt="Level sets of a saddle, with contour lines and gradient arrows"></div>
+      </div>
+    </section>
+
+    <section id="appearance">
+      <h2><span class="n">8</span>Appearance and local files</h2>
+      <p>Choose a look in Settings: System, Pencil, Paper, Fog, Slate, Midnight or Harbor. Interface zoom (<kbd>⌘+</kbd>, <kbd>⌘−</kbd>, <kbd>⌘0</kbd>) changes the size of the on-screen controls; the preview and printed card have their own size settings.</p>
+      <p>Your vault holds your Markdown files, manuscripts and attachments. Editing and typesetting happen on your Mac, and vault snapshots can be restored from Settings. The browser clipper and Zotero talk only to their own sources.</p>
+    </section>
+
+    <section id="reading">
+      <h2><span class="n">9</span>Further reading</h2>
+      <ul>
+        <li>Johannes F. K. Schmidt, <a href="https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/pdf/jschmidt_niklas-luhmanns-card-index_-sociologica_2018_12-1.pdf">“Niklas Luhmann’s Card Index”</a>.</li>
+        <li>Umberto Eco, <a href="https://mitpress.mit.edu/9780262527132/how-to-write-a-thesis/"><em>How to Write a Thesis</em></a>, especially the chapters on index cards and the work plan.</li>
+        <li>Sönke Ahrens, <em>How to Take Smart Notes</em>.</li>
+      </ul>
+    </section>
+
+  </article>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>notebauer · MIT License</span>
+    <nav>
+      <a href="./">Home</a>
+      <a href="library.html">Library</a>
+      <span>Coming soon for Mac</span>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  const h = document.querySelector('.site-header');
+  const onScroll = () => h.classList.toggle('scrolled', scrollY > 8);
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const links = [...document.querySelectorAll('.toc a')];
+  const io = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.hash === '#' + e.target.id)); });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  document.querySelectorAll('.prose section').forEach(s => io.observe(s));
+</script>
+</body>
+</html>
