@@ -1,7 +1,7 @@
 # notebauer.com
 
 The website for [notebauer](https://notebauer.com), a free, open-source Zettelkasten app for paper and screen.
-Plain HTML and CSS, no build step. Published with GitHub Pages.
+Plain HTML and CSS, no build step. Hosted on Hostinger. notebauer is licensed under the GNU GPL v3.
 
 - `index.html`: home page
 - `docs.html`: the guide

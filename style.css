@@ -894,3 +894,10 @@ a.launch:hover { color: var(--plum-deep); transform: translateY(-2px); box-shado
   .demo-card { aspect-ratio: auto; min-height: 62vw; padding: 22px 22px 20px; }
   .demo-out .o-quote { font-size: 14px; }
 }
+
+/* platform logos beside the download */
+.platforms { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; margin-top: 18px; font: 600 13px/1 var(--sans); letter-spacing: .02em; }
+.platforms .os { display: inline-flex; align-items: center; gap: 7px; color: inherit; text-decoration: none; opacity: .92; transition: opacity .15s; }
+.platforms .os svg { width: 18px; height: 18px; flex: none; }
+.platforms a.os:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
+.platforms .os.soon { opacity: .5; cursor: default; }
