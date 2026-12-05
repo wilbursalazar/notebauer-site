@@ -12,8 +12,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#fcf6ec">
-<link rel="stylesheet" href="style.css?v=13">
+<meta name="theme-color" content="#442b3f">
+<link rel="stylesheet" href="style.css?v=23">
 </head>
 <body>
 
@@ -26,37 +26,124 @@
       <a href="docs.html">Guide</a>
       <a href="library.html">Library</a>
     </nav>
-    <span class="btn small soon" aria-disabled="true">Coming soon</span>
+    <a class="btn small" href="download/Notebauer-beta-macOS-arm64.zip">Download beta</a>
   </div>
 </header>
 
 <main>
 
-<section class="hero">
+<section class="hero2">
   <div class="wrap">
-    <div>
-      <div class="eyebrow">Free for Mac</div>
-      <h1>A slip box you can hold.</h1>
-      <p class="lede">Keep what you read. Connect what you think. Write with everything in reach. Print it all on real index cards.</p>
+    <div class="hero2-head">
+      <div class="eyebrow">Free for Mac · Now in beta</div>
+      <h1>A slip box you can <em>hold</em>.</h1>
+      <p class="lede">Write cards. Link them like Luhmann did. Watch them typeset as you type, then print them on real index cards.</p>
       <div class="cta-row">
-        <img class="appicon" src="images/brand/app-icon.svg" width="64" height="64" alt="">
-        <span class="btn soon" aria-disabled="true">Coming soon for Mac</span>
+        <a class="launch" href="download/Notebauer-beta-macOS-arm64.zip" download aria-label="Download the notebauer beta for Mac"><img src="images/brand/app-icon.svg" width="56" height="56" alt=""><span><small>Beta · Download</small><b>notebauer for Mac</b></span></a>
         <a class="text-link" href="docs.html">Read the guide →</a>
       </div>
-      <p class="fineprint">Free and open source · For any Mac with macOS 13 or later</p>
+      <p class="beta-note">Beta 1 for Apple silicon, macOS 13 or later. It isn’t notarized yet, so the first time you open it, go to System Settings → Privacy &amp; Security and click <b>Open Anyway</b>. Also available: the <a href="download/Notebauer-Clipper-Chrome.zip">Chrome clipper</a> and <a href="download/SHA256SUMS.txt">checksums</a>.</p>
     </div>
-    <div class="stack" aria-label="Three printed index cards">
-      <div class="pc"><img src="images/card-luhmann-addresses.png" width="898" height="538" alt="Index card 1/1, Fixed addresses, with a tree of addresses 21, 21/1, 21/1a and 21/2"></div>
-      <div class="pc"><img src="images/math-maxwell.png" width="898" height="538" alt="Index card with Maxwell’s equations beside electric field lines between two charges"></div>
-      <div class="pc"><img src="images/card-luhmann-branching.png" width="1000" height="600" alt="Index card 1/1a, Branching inside the sequence, showing where a new card fits between 21/1 and 21/2"></div>
+    <div class="demo" aria-label="A card being written in Markdown on the left and typeset as a printed index card on the right">
+      <div class="demo-editor">
+        <div class="demo-bar"><i></i><i></i><i></i><span class="demo-file">Aquinas on memory.md</span></div>
+        <pre class="demo-src" aria-hidden="true"></pre>
+      </div>
+      <div class="demo-arrow" aria-hidden="true">→</div>
+      <div class="demo-card"><span class="demo-addr">4/1</span><div class="demo-out"></div></div>
     </div>
   </div>
 </section>
 
-<section class="writeflow band" id="writing">
+<div id="features">
+
+<section class="ch ch-saffron">
+  <div class="wrap ch-split">
+    <div class="ch-text">
+      <div class="kicker"><b>01</b> Cards</div>
+      <h2>One idea per card.</h2>
+      <p>Catch a quick thought, keep a passage with its source, develop an idea of your own, or file a book. Each card is small enough to move, and every one is a plain file you own.</p>
+      <ul class="chips"><li class="c-quick">Quick</li><li class="c-research">Research</li><li class="c-zettel">Zettel</li><li class="c-bib">Bibliography</li></ul>
+    </div>
+    <div class="typefan" aria-label="Four kinds of card">
+      <article class="pcard tf"><span class="tf-type c-quick">Quick</span><h3>Luhmann used A6 slips?</h3><p>Check this before writing the chapter.</p></article>
+      <article class="pcard tf"><span class="tf-type c-research">Research</span><h3>Eco on reading cards</h3><p>Source: Eco, <i>How to Write a Thesis</i>. Response: a card per reading makes it reusable.</p></article>
+      <article class="pcard tf"><span class="tf-type c-zettel">Zettel</span><span class="corner">4/1</span><h3>Aquinas on memory</h3><p>“Whatever a man wishes to retain in his memory he must carefully consider and set in order…”</p></article>
+      <article class="pcard tf"><span class="tf-type c-bib">Bibliography</span><h3>Eco, How to Write a Thesis</h3><p>MIT Press, 2015. Cited on 3 cards.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="ch ch-teal">
   <div class="wrap">
     <div class="section-head">
-      <div class="kicker">Writing</div>
+      <div class="kicker"><b>02</b> Rendering</div>
+      <h2>Typeset like a book, as you type.</h2>
+      <p>Equations look like the textbook. Poems keep their shape. A few bars of music sit beside your notes. Every card is beautiful on screen and on paper.</p>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Typeset cards: a poem, sheet music, equations and plots">
+    <div class="track">
+      <img src="images/card-poem.png?v=2" alt="" loading="lazy">
+      <img src="images/math-maxwell.png" alt="" loading="lazy">
+      <img src="images/card-score.png" alt="" loading="lazy">
+      <img src="images/math-surface.png" alt="" loading="lazy">
+      <img src="images/math-feynman.png" alt="" loading="lazy">
+      <img src="images/math-hydrogen.png" alt="" loading="lazy">
+      <img src="images/math-bloch.png" alt="" loading="lazy">
+      <img src="images/math-saddle.png" alt="" loading="lazy">
+      <img src="images/math-box.png" alt="" loading="lazy">
+      <img src="images/card-poem.png?v=2" alt="" loading="lazy">
+      <img src="images/math-maxwell.png" alt="" loading="lazy">
+      <img src="images/card-score.png" alt="" loading="lazy">
+      <img src="images/math-surface.png" alt="" loading="lazy">
+      <img src="images/math-feynman.png" alt="" loading="lazy">
+      <img src="images/math-hydrogen.png" alt="" loading="lazy">
+      <img src="images/math-bloch.png" alt="" loading="lazy">
+      <img src="images/math-saddle.png" alt="" loading="lazy">
+      <img src="images/math-box.png" alt="" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="ch ch-lavender">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker"><b>03</b> Linking</div>
+      <h2>A real Zettelkasten.</h2>
+      <p>Each new idea sits right behind the thought it grew from. Links reach across the whole box, so ideas you had months apart can find each other.</p>
+    </div>
+    <div class="zk-scroll"><svg class="zk" viewBox="0 0 960 440" role="img" aria-label="A map of cards for an essay on slow reading: Reading slowly branches to Rereading beats highlighting, Attention can be trained and Notes that talk back; dashed links reach across to Memory and the page">
+      <g class="zk-tree">
+        <path d="M200 215 H225 V75 H250"/><path d="M200 215 H250"/><path d="M200 215 H225 V355 H250"/>
+        <path d="M440 75 H480"/><path d="M670 75 H710"/><path d="M440 215 H480"/>
+      </g>
+      <g class="zk-links">
+        <path d="M345 180 C 300 150, 300 140, 345 110"/>
+        <path d="M670 215 C 690 260, 690 290, 710 315"/>
+        <path d="M805 280 C 830 200, 830 160, 805 110"/>
+        <path d="M440 355 C 560 400, 640 380, 710 350"/>
+      </g>
+      <g class="zk-nodes">
+        <g class="zk-node" style="--d:0s" transform="translate(10 180)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1</text><text class="zk-title" x="14" y="36">Reading slowly</text></g>
+        <g class="zk-node" style="--d:0.15s" transform="translate(250 40)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/1</text><text class="zk-title" x="14" y="36">Rereading beats</text><text class="zk-title" x="14" y="54">highlighting</text></g>
+        <g class="zk-node" style="--d:0.3s" transform="translate(480 40)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/1a</text><text class="zk-title" x="14" y="36">Why margins matter</text></g>
+        <g class="zk-node" style="--d:0.45s" transform="translate(710 40)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/1a1</text><text class="zk-title" x="14" y="36">Marginalia</text><text class="zk-title" x="14" y="54">as dialogue</text></g>
+        <g class="zk-node" style="--d:0.3s" transform="translate(250 180)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/2</text><text class="zk-title" x="14" y="36">Attention</text><text class="zk-title" x="14" y="54">can be trained</text></g>
+        <g class="zk-node" style="--d:0.45s" transform="translate(480 180)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/2a</text><text class="zk-title" x="14" y="36">Boredom as a signal</text></g>
+        <g class="zk-node" style="--d:0.45s" transform="translate(250 320)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">1/3</text><text class="zk-title" x="14" y="36">Notes that talk back</text></g>
+        <g class="zk-node" style="--d:0.6s" transform="translate(710 280)"><rect width="190" height="70" rx="5"/><text class="zk-addr" x="178" y="20" text-anchor="end">2</text><text class="zk-title" x="14" y="36">Memory and the page</text></g>
+      </g>
+    </svg></div>
+    <p class="zk-hint">Swipe to explore the map →</p>
+    <div class="zk-legend"><span><i class="lg-tree"></i>Branch and continue: a train of thought, in order</span><span><i class="lg-link"></i>Links: across the box, both ways</span></div>
+  </div>
+</section>
+
+<section class="writeflow ch ch-sage" id="writing">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker"><b>04</b> Research into writing</div>
       <h2>Write, and your notes fall into place.</h2>
       <p>No sorting first. Start writing, and the notes you need gather under each heading, right beside your words.</p>
     </div>
@@ -116,164 +203,44 @@
   </div>
 </section>
 
-<section class="desk">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>A writing desk and a paper slip box, in one.</h2>
-      <p>Save a passage with its source. Turn your response into an idea of your own. Arrange your cards, write beside them, then print them and file them away. notebauer is a quiet place for the work between reading something and writing something of your own.</p>
+<section class="ch ch-coral">
+  <div class="wrap ch-split">
+    <div class="ch-text">
+      <div class="kicker"><b>05</b> Printing</div>
+      <h2>Then hold it in your hand.</h2>
+      <p>Print on real 3×5 index cards: one at a time, a whole train of thought, or only what’s new. Each link prints with its card’s number, so you can follow a thought through the drawer by hand.</p>
+      <ul class="chips chips-dark"><li>Exact 3×5</li><li>Black or color</li><li>Links with numbers</li><li>Only what’s new</li></ul>
     </div>
-    <figure style="margin:0">
-      <div class="window"><img src="images/app-hero.jpg" width="1410" height="840" alt="notebauer showing a card being written on the left and the finished index card on the right"></div>
-      <figcaption>Write on the left. The finished index card appears on the right as you type.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section id="how" class="band">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">How it works</div>
-      <h2>From a single quote to a finished chapter.</h2>
-    </div>
-    <div class="steps">
-      <article class="ruled">
-        <span class="addr">1/1</span>
-        <h3>Keep the source with the thought</h3>
-        <p>Save a passage with where it came from and why it mattered to you, from a PDF, an ebook, a web page or your Zotero library.</p>
-      </article>
-      <article class="ruled">
-        <span class="addr">1/2</span>
-        <h3>Give each idea a home</h3>
-        <p>Every idea gets a number that never changes. Follow-up thoughts sit right behind it, so a train of thought stays together.</p>
-      </article>
-      <article class="ruled">
-        <span class="addr">1/3</span>
-        <h3>Lay out the argument</h3>
-        <p>Spread your cards out as you would on a table, and try new orders until the argument holds.</p>
-      </article>
-      <article class="ruled">
-        <span class="addr">1/4</span>
-        <h3>Write with it all in reach</h3>
-        <p>Draft beside your cards and pull in what you need. Print the chapter, or save it as a PDF to share.</p>
-      </article>
-      <article class="ruled wide">
-        <span class="addr">1/5</span>
-        <h3>File the ideas on paper</h3>
-        <p>Print your ideas on real index cards, one at a time or a whole train of thought. Each link prints with its card’s number, so you can follow it through the box by hand. notebauer remembers what you haven’t printed yet.</p>
-      </article>
-    </div>
-    <div class="pair">
-      <div class="pc-flat"><img src="images/card-luhmann-addresses.png" width="898" height="538" loading="lazy" alt="Printed card 1/1, Fixed addresses"></div>
-      <div class="pc-flat"><img src="images/card-luhmann-branching.png" width="1000" height="600" loading="lazy" alt="Printed card 1/1a, Branching inside the sequence"></div>
-    </div>
-  </div>
-</section>
-
-<section id="linking">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Linking</div>
-      <h2>Ideas that point to each other.</h2>
-      <p>Link any card to any other. Every card remembers who points to it, on screen and on paper.</p>
-    </div>
-    <div class="linkgrid">
-      <figure class="pc-flat link-hero"><img src="images/card-links.png" width="1000" height="600" loading="lazy" alt="Index card 1/2, Links across the box, whose links print with their addresses: Fixed addresses (1/1), Branching inside the sequence (1/1a), The keyword register (1/3), Serendipity by design (1/5)"><figcaption>On paper, each link carries the number of the card it points to.</figcaption></figure>
-      <div class="linkcards">
-        <article class="ruled"><span class="addr">[[ ]]</span><h3>Link as you write</h3><p>Start typing a card’s name and pick it. Mention an idea that doesn’t exist yet, and notebauer starts a card for it.</p></article>
-        <article class="ruled"><span class="addr">←</span><h3>See who’s talking</h3><p>Every card shows the cards that link to it, so a connection always works both ways.</p></article>
-        <article class="ruled"><span class="addr">21/1a</span><h3>Ideas that grow in place</h3><p>Add the next thought beside a card, or branch off right behind it. Your train of thought stays in order.</p></article>
-        <article class="ruled"><span class="addr">(1/1)</span><h3>Links you can follow by hand</h3><p>On a printed card, each link shows its card’s number, so you can find it in the box in seconds.</p></article>
+    <div class="printer" aria-label="Index cards coming out of a printer">
+      <div class="printer-body"><span class="printer-slot"></span><span class="printer-led"></span></div>
+      <div class="printer-tray">
+        <img class="pc-out" style="--i:0" src="images/card-eco-reading.png" alt="" loading="lazy">
+        <img class="pc-out" style="--i:1" src="images/card-score.png" alt="" loading="lazy">
+        <img class="pc-out" style="--i:2" src="images/card-poem.png?v=2" alt="" loading="lazy">
       </div>
     </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap split flip">
-    <figure style="margin:0">
-      <div class="window"><img src="images/app-exposition.jpg" width="1250" height="700" loading="lazy" alt="A chapter being written beside an open note card"></div>
-    </figure>
-    <div>
-      <div class="kicker">Arrange freely</div>
-      <h2>Rearrange the chapter. The slip box stays put.</h2>
-      <p>Move cards around a board, reshape a draft, use the same card in three projects. Every card keeps its place in your box, so nothing gets lost along the way.</p>
-    </div>
-  </div>
-</section>
+</div>
 
-<section id="print">
-  <div class="wrap split">
-    <div>
-      <div class="kicker">Printing</div>
-      <h2>Real 3×5 cards, ready to file.</h2>
-      <p>What you see is exactly what comes out of the printer, equations and pictures included.</p>
-      <ul class="ticks">
-        <li><strong>Exact size.</strong> Prints on standard 3×5 index cards, sideways or upright. Longer notes flow onto a second card.</li>
-        <li><strong>Paper you can navigate.</strong> Links print with the number of the card they point to, like <span class="linknum">Fixed addresses (1/1)</span>.</li>
-        <li><strong>Black or color.</strong> Crisp black and gray for a laser printer, or full color when you want it.</li>
-        <li><strong>Whole stacks at once.</strong> Print a folder, a train of thought, or just what’s new since last time.</li>
-        <li><strong>Easy to sort.</strong> A small label in the corner says what each card is about.</li>
-      </ul>
-    </div>
-    <div class="fan" aria-label="Printed index cards">
-      <div class="pc-flat"><img src="images/card-eco-reading.png" width="1000" height="600" loading="lazy" alt="A research card about Eco on reading cards, with a paraphrase, source and response"></div>
-      <div class="pc-flat"><img src="images/card-commonplace-themes.png" width="1000" height="600" loading="lazy" alt="Themes sort the box, a card with three illustrated theme labels"></div>
-      <div class="pc-flat"><img src="images/math-feynman.png" width="898" height="538" loading="lazy" alt="Electron–positron annihilation, with a Feynman diagram and the QED Lagrangian"></div>
-    </div>
-  </div>
-</section>
-
-<section id="verse" class="band">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Math, poetry, music</div>
-      <h2>Equations, poems and scores, beautifully set.</h2>
-      <p>Every card is typeset like a printed page as you write. Formulas look like the textbook, poems keep their shape, and a few bars of music sit right beside your notes.</p>
-    </div>
-    <div class="gallery gallery-4">
-      <figure class="pc-flat"><img src="images/card-poem.png" width="1000" height="600" loading="lazy" alt="Emily Dickinson’s poem Hope is the thing with feathers, typeset on an index card with its stanzas"><figcaption>A poem keeps its stanzas</figcaption></figure>
-      <figure class="pc-flat"><img src="images/card-score.png" width="1000" height="600" loading="lazy" alt="The opening bars of Bach’s Minuet in G in music notation on an index card"><figcaption>A melody in real notation</figcaption></figure>
-      <figure class="pc-flat"><img src="images/math-maxwell.png" width="898" height="538" loading="lazy" alt="Maxwell’s equations beside electric field lines between two charges"><figcaption>Equations and field lines</figcaption></figure>
-      <figure class="pc-flat"><img src="images/math-surface.png" width="898" height="538" loading="lazy" alt="A surface and its gradient, with a shaded 3-D mesh"><figcaption>Plots in three dimensions</figcaption></figure>
-    </div>
-    <p class="center-note">Rather not write code? Build flowcharts, timelines, graphs and Venn diagrams from a simple form.</p>
-  </div>
-</section>
-
-<section id="features">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Features</div>
-      <h2>Everything between reading and writing.</h2>
-      <p>Pick a card from the index, then follow its links.</p>
-    </div>
-    <div class="fx">
-      <aside class="pcard fx-index"><span class="label">Index</span><h3>Everything between reading and writing</h3><div class="fx-group"><h4>Capture <span class="ln">1</span></h4><ul><li><button type="button" data-f="1/1">Quick Capture <span class="ln">(1/1)</span></button></li><li><button type="button" data-f="1/2">Read and highlight <span class="ln">(1/2)</span></button></li><li><button type="button" data-f="1/3">Zotero citations <span class="ln">(1/3)</span></button></li><li><button type="button" data-f="1/4">Web clipper <span class="ln">(1/4)</span></button></li></ul></div><div class="fx-group"><h4>Connect <span class="ln">2</span></h4><ul><li><button type="button" data-f="2/1" aria-current="true">Links both ways <span class="ln">(2/1)</span></button></li><li><button type="button" data-f="2/2">Numbered ideas <span class="ln">(2/2)</span></button></li><li><button type="button" data-f="2/3">Find anything <span class="ln">(2/3)</span></button></li><li><button type="button" data-f="2/4">Boards <span class="ln">(2/4)</span></button></li></ul></div><div class="fx-group"><h4>Write <span class="ln">3</span></h4><ul><li><button type="button" data-f="3/1">Write beside your cards <span class="ln">(3/1)</span></button></li><li><button type="button" data-f="3/2">Beautiful math <span class="ln">(3/2)</span></button></li><li><button type="button" data-f="3/3">Poetry <span class="ln">(3/3)</span></button></li><li><button type="button" data-f="3/4">Sheet music <span class="ln">(3/4)</span></button></li></ul></div><div class="fx-group"><h4>Print &amp; keep <span class="ln">4</span></h4><ul><li><button type="button" data-f="4/1">Real index cards <span class="ln">(4/1)</span></button></li><li><button type="button" data-f="4/2">Sort by subject <span class="ln">(4/2)</span></button></li><li><button type="button" data-f="4/3">Seven looks <span class="ln">(4/3)</span></button></li><li><button type="button" data-f="4/4">Your files, yours <span class="ln">(4/4)</span></button></li></ul></div></aside>
-      <article class="pcard fx-card" aria-live="polite"><span class="corner">2/1</span><h3>Links both ways</h3><p>Link any card to any other as you write. Every card also shows who links to it, so a connection is never one-sided.</p><div class="fx-img"><img src="images/card-links.png" alt=""></div><div class="fx-rel"><span>Related</span><ul><li><button type="button" data-f="2/2">Numbered ideas</button> <span class="ln">(2/2)</span></li><li><button type="button" data-f="4/1">Real index cards</button> <span class="ln">(4/1)</span></li></ul></div></article>
-    </div>
-    <script type="application/json" id="fx-data">{"1/1": {"t": "Quick Capture", "d": "A thought arrives while you’re in another app. One shortcut, a few words, and it’s safe in your box, ready to grow.", "img": null, "rel": ["1/2", "2/2"], "ex": {"k": "Quick", "t": "Luhmann used A6 slips, not 3×5 cards?", "l": "Check this before writing the chapter."}}, "1/2": {"t": "Read and highlight", "d": "Read PDFs and ebooks right in notebauer. Highlight a passage and it becomes a card that remembers exactly where it came from.", "img": "card-eco-reading.png", "rel": ["1/3", "3/1"]}, "1/3": {"t": "Zotero citations", "d": "Cite any item in your Zotero library, down to the page. Your sources stay attached to the ideas they started.", "img": null, "rel": ["1/2", "3/1"], "ex": {"k": "Research", "t": "Eco on reading cards", "l": "Source: Eco, How to Write a Thesis · cited from Zotero"}}, "1/4": {"t": "Web clipper", "d": "Select a passage on any web page and send it to notebauer. A copy of the page is saved with it, in case the link ever disappears.", "img": null, "rel": ["1/1", "2/1"], "ex": {"k": "Web clip", "t": "Inside the card archive", "l": "Saved with a copy of the page, just in case."}}, "2/1": {"t": "Links both ways", "d": "Link any card to any other as you write. Every card also shows who links to it, so a connection is never one-sided.", "img": "card-links.png", "rel": ["2/2", "4/1"]}, "2/2": {"t": "Numbered ideas", "d": "Every idea gets a number that never changes. A follow-up sits right behind the card it grows from, so a train of thought stays together.", "img": "card-luhmann-branching.png", "rel": ["2/1", "2/4"]}, "2/3": {"t": "Find anything", "d": "Type a few letters of a title, a number or a phrase, and you’re there. Open two cards side by side to compare.", "img": null, "rel": ["2/1", "2/2"], "ex": {"k": "Find", "t": "“branch”", "l": "Branching inside the sequence (1/1a) · Fixed addresses (1/1)"}}, "2/4": {"t": "Boards", "d": "Spread your cards out like on a big table. Group them, shuffle them, and try orders until the argument holds.", "img": null, "rel": ["3/1", "2/2"], "ex": {"k": "Board", "t": "Chapter 2: the argument", "l": "Claim · Source · Counterexample · Reply"}}, "3/1": {"t": "Write beside your cards", "d": "Draft with the cards for each section at your side. Bring in a quote, footnote and all, with a click.", "img": "app-exposition.jpg", "rel": ["1/3", "2/4"]}, "3/2": {"t": "Beautiful math", "d": "Equations, plots and diagrams are typeset as you type, and look like the textbook. Rather not write code? Build a diagram from a simple form.", "img": "math-maxwell.png", "rel": ["3/3", "4/1"]}, "3/3": {"t": "Poetry", "d": "Poems keep their line breaks, indents and stanzas exactly as written, on screen and in print.", "img": "card-poem.png", "rel": ["3/4", "3/2"]}, "3/4": {"t": "Sheet music", "d": "Write a melody or a few bars in real notation, right beside your notes about it.", "img": "card-score.png", "rel": ["3/3", "4/1"]}, "4/1": {"t": "Real index cards", "d": "Print on standard 3×5 cards: one at a time, a whole train of thought, or just what’s new. Each link prints with its card’s number, so you can follow it by hand.", "img": "card-luhmann-addresses.png", "rel": ["4/2", "2/1"]}, "4/2": {"t": "Sort by subject", "d": "A subject index and a small label in each card’s corner keep the box tidy, on screen and in the drawer.", "img": "card-commonplace-themes.png", "rel": ["4/1", "2/3"]}, "4/3": {"t": "Seven looks", "d": "Choose the mood that suits your work, from soft paper tones to a quiet midnight theme.", "img": null, "rel": ["4/4", "3/2"], "ex": {"k": "Settings", "t": "Seven looks", "l": "System · Pencil · Paper · Fog · Slate · Midnight · Harbor"}}, "4/4": {"t": "Your files, yours", "d": "Every card is a plain text file in a folder you choose. No account, no lock-in. Bring your Obsidian notes along.", "img": null, "rel": ["4/3", "2/3"], "ex": {"k": "Folder", "t": "Notebauer", "l": "Fixed addresses.md · Links across the box.md · Branching inside the sequence.md"}}}</script>
-    </div>
-  </div>
-</section>
-
-<section class="band">
+<section class="ch ch-cream">
   <div class="wrap">
     <div class="section-head">
       <div class="kicker">Who it’s for</div>
       <h2>Made for the work you do.</h2>
     </div>
-    <div class="uses-list">
-      <div class="use-item"><span class="use-label">Research</span><h3>Thesis</h3><p>A card for every source. Gather the evidence for each chapter beside the draft, with every citation kept in one place.</p></div>
-      <div class="use-item"><span class="use-label">Commonplace</span><h3>Essays</h3><p>Collect the passages you love, spread them out, and find the outline hiding in them.</p></div>
-      <div class="use-item"><span class="use-label">Story</span><h3>Fiction</h3><p>One scene per card. Shuffle them until the story clicks.</p></div>
-      <div class="use-item"><span class="use-label">STEM</span><h3>Study</h3><p>Definitions, proofs and diagrams on cards you can shuffle, and print a stack for review.</p></div>
-      <div class="use-item"><span class="use-label">Debate</span><h3>Cases</h3><p>Build both sides of an argument and see how every claim, objection and reply fits together.</p></div>
-      <div class="use-item"><span class="use-label">Daily</span><h3>Habits</h3><p>Print a habit tracker or a to-do list, and keep the week’s plan on your desk.</p></div>
+    <div class="bento">
+      <article class="bento-tile t-thesis"><span class="use-label">Research</span><h3>Thesis</h3><p>A card for every source. Gather the evidence for each chapter beside the draft, with every citation kept in one place. When the draft is done, so is the research.</p><span class="bento-glyph" aria-hidden="true">§</span></article>
+      <article class="bento-tile t-essays"><span class="use-label">Commonplace</span><h3>Essays</h3><p>Collect the passages you love, spread them out, and find the outline hiding in them.</p><span class="bento-glyph" aria-hidden="true">❝</span></article>
+      <article class="bento-tile t-fiction"><span class="use-label">Story</span><h3>Fiction</h3><p>One scene per card. Shuffle them until the story clicks.</p><span class="bento-glyph" aria-hidden="true">✎&#xFE0E;</span></article>
+      <article class="bento-tile t-study"><span class="use-label">STEM</span><h3>Study</h3><p>Definitions, proofs and diagrams on cards you can shuffle, and print a stack for review.</p><span class="bento-glyph" aria-hidden="true">∑</span></article>
+      <article class="bento-tile t-cases"><span class="use-label">Debate</span><h3>Cases</h3><p>Build both sides of an argument and see how every claim, objection and reply fits together.</p><span class="bento-glyph" aria-hidden="true">⚖&#xFE0E;</span></article>
     </div>
   </div>
 </section>
 
-<section>
+<section class="ch ch-night">
   <div class="wrap">
     <div class="facts">
       <div>
@@ -282,7 +249,7 @@
         <p>Every card is a plain text file in a folder you choose. Open it with other apps today, or in twenty years.</p>
       </div>
       <div>
-        <svg class="icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="7" width="26" height="17" rx="2"/><path d="M13 30h10M18 24v6"/></svg>
+        <svg class="icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="16" width="20" height="15" rx="2.5"/><path d="M12 16v-4a6 6 0 0 1 12 0v4"/><path d="M18 22v4"/></svg>
         <h3>Private by design</h3>
         <p>Everything happens on your Mac. No account, no cloud, no subscription. Snapshots let you go back in time.</p>
       </div>
@@ -295,17 +262,17 @@
   </div>
 </section>
 
-<section class="closing band">
+<section class="closing ch-sun">
   <div class="wrap">
     <h2>Start your slip box.</h2>
-    <p class="lede">Free for Mac. Coming soon.</p>
+    <p class="lede">Free for Mac. Now in beta.</p>
     <div class="cta-row">
-      <img class="appicon" src="images/brand/app-icon.svg" width="64" height="64" alt="">
-        <span class="btn soon" aria-disabled="true">Coming soon for Mac</span>
+      <a class="launch" href="download/Notebauer-beta-macOS-arm64.zip" download aria-label="Download the notebauer beta for Mac"><img src="images/brand/app-icon.svg" width="56" height="56" alt=""><span><small>Beta · Download</small><b>notebauer for Mac</b></span></a>
       <a class="text-link" href="docs.html">Read the guide →</a>
     </div>
   </div>
 </section>
+
 
 </main>
 
@@ -315,7 +282,7 @@
     <nav>
       <a href="docs.html">Guide</a>
       <a href="library.html">Library</a>
-      <span>Coming soon for Mac</span>
+      <a href="download/Notebauer-beta-macOS-arm64.zip">Download the beta</a>
     </nav>
   </div>
 </footer>
@@ -324,8 +291,103 @@
   const h = document.querySelector('.site-header');
   const onScroll = () => h.classList.toggle('scrolled', scrollY > 8);
   addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Writing section: the illustration follows the step being read.
+  // Opening: a card types itself and typesets beside it.
+  const scenes = [
+    { file: 'Aquinas on memory.md', addr: '4/1', lines: [
+      ['# Aquinas on memory', 'h', 'Aquinas on memory'],
+      ['#memory', 'tag', 'Memory'],
+      ['', null],
+      ['> Whatever a man wishes to retain in his memory', 'q', '“Whatever a man wishes to retain in his memory'],
+      ['> he must carefully consider and set in order,', 'q+', ' he must carefully consider and set in order,'],
+      ['> so that he may pass easily from one memory to another.', 'q+', ' so that he may pass easily from one memory to another.”'],
+      ['', null],
+      ['— Aquinas, Summa Theologiae II-II, q. 49, a. 1', 'by', 'Thomas Aquinas, <i>Summa Theologiae</i> II-II, q. 49, a. 1'],
+      ['', null],
+      ['See also [[A place for every thought]]', 'p', 'See also <u>A place for every thought</u> <span class="ln">(4/2)</span>'] ] },
+    { file: 'Supply meets demand.md', addr: '7/2', lines: [
+      ['# Supply meets demand', 'h', 'Supply meets demand'],
+      ['#economics', 'tag', 'Economics'],
+      ['', null],
+      ['Price settles where the two curves cross.', 'p', 'Price settles where the two curves cross.'],
+      ['', null],
+      ['```typst', null],
+      ['#plot.plot(size: (5, 3), {', null],
+      ['  plot.add(domain: (0, 10), x => 10 - x)', null],
+      ['  plot.add(domain: (0, 10), x => 2 + x)', null],
+      ['})', null],
+      ['```', 'chart', '<svg class="o-chart" viewBox="0 0 220 128" aria-label="Supply and demand curves crossing at equilibrium"><path d="M20 10 V115 H205" fill="none" stroke="#1d1a1c" stroke-width="1.2"/><path d="M20 27.5 L200 115" stroke="#442b3f" stroke-width="2.2"/><path d="M20 97.5 L200 10" stroke="#c94f35" stroke-width="2.2"/><path d="M92 62.5 V115 M92 62.5 H20" stroke="#8a8588" stroke-width="1" stroke-dasharray="3 3"/><circle cx="92" cy="62.5" r="3.6" fill="#1d1a1c"/><text x="98" y="58" font-size="11" font-style="italic">E</text><text x="186" y="104" font-size="11" fill="#442b3f">D</text><text x="186" y="26" font-size="11" fill="#c94f35">S</text><text x="8" y="16" font-size="11" font-style="italic">P</text><text x="206" y="126" font-size="11" font-style="italic">Q</text><text x="88" y="126" font-size="9" fill="#6f6a6d">4</text><text x="9" y="66" font-size="9" fill="#6f6a6d">6</text></svg>'] ] },
+    { file: 'The Destruction of Sennacherib.md', addr: '3/1', lines: [
+      ['# The Destruction of Sennacherib', 'h', 'The Destruction of Sennacherib'],
+      ['#poetry', 'tag', 'Poetry'],
+      ['', null],
+      ['The Assyrian came down like the wolf on the fold,', 'v', 'The Assyrian came down like the wolf on the fold,'],
+      ['And his cohorts were gleaming in purple and gold;', 'v', 'And his cohorts were gleaming in purple and gold;'],
+      ['And the sheen of their spears was like stars on the sea,', 'v', 'And the sheen of their spears was like stars on the sea,'],
+      ['When the blue wave rolls nightly on deep Galilee.', 'v', 'When the blue wave rolls nightly on deep Galilee.'],
+      ['', null],
+      ['— Lord Byron', 'by', 'Lord Byron'] ] }
+  ];
+  const srcEl = document.querySelector('.demo-src'), outEl = document.querySelector('.demo-out');
+  const addrEl = document.querySelector('.demo-addr'), fileEl = document.querySelector('.demo-file');
+  const esc = t => t.replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+  const tint = t => esc(t).split('\n').map(l =>
+    /^```|^\s*#?plot|^\}\)/.test(l) ? `<span class="s-code">${l}</span>` :
+    /^&gt; /.test(l) ? `<span class="s-quote">${l}</span>` :
+    /^# /.test(l) ? `<span class="s-h">${l}</span>` :
+    /^#\w/.test(l) ? `<span class="s-tag">${l}</span>` :
+    /^\$\$/.test(l) ? `<span class="s-math">${l}</span>` :
+    l.replace(/\[\[([^\]]*)\]\]?/g, m => `<span class="s-link">${m}</span>`)).join('\n');
+  const renderOut = (scene, upto) => {
+    let html = '', p = null, verse = [], quote = false;
+    const flush = () => { if (p !== null) { html += quote ? `<blockquote class="o-quote">${p}</blockquote>` : `<p>${p}</p>`; p = null; quote = false; } if (verse.length) { html += `<div class="o-verse">${verse.join('<br>')}</div>`; verse = []; } };
+    scene.lines.slice(0, upto).forEach(([, kind, out]) => {
+      if ((kind === 'p+' || kind === 'q+') && p !== null) { p += out; return; }
+      if (kind === 'q') { flush(); p = out; quote = true; return; }
+      if (kind === 'v') { if (p !== null) { html += `<p>${p}</p>`; p = null; } verse.push(out); return; }
+      flush();
+      if (kind === 'h') html += `<h3>${out}</h3>`;
+      else if (kind === 'tag') html += `<div class="o-theme">${out}</div>`;
+      else if (kind === 'chart') html += `<div class="o-chart-wrap">${out}</div>`;
+      else if (kind === 'p') p = out;
+      else if (kind === 'math') html += `<div class="o-math">${out}</div>`;
+      else if (kind === 'by') html += `<div class="o-by">${out}</div>`;
+    });
+    flush();
+    const before = outEl.innerHTML;
+    outEl.innerHTML = html;
+    if (html !== before && outEl.lastElementChild) outEl.lastElementChild.classList.add('pop');
+  };
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  let visible = true;
+  const waitVisible = async () => { while (!visible || document.hidden) await sleep(300); };
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(document.querySelector('.demo'));
+  const run = async () => {
+    for (let s = 0; ; s = (s + 1) % scenes.length) {
+      const sc = scenes[s];
+      addrEl.textContent = sc.addr; fileEl.textContent = sc.file;
+      outEl.innerHTML = ''; let typed = '';
+      document.querySelector('.demo-card').classList.remove('done');
+      for (let i = 0; i < sc.lines.length; i++) {
+        const line = sc.lines[i][0];
+        for (const ch of line) { await waitVisible(); typed += ch; srcEl.innerHTML = tint(typed) + '<span class="caret"></span>'; await sleep(26 + Math.random() * 30); }
+        renderOut(sc, i + 1);
+        typed += '\n'; srcEl.innerHTML = tint(typed) + '<span class="caret"></span>';
+        await sleep(line ? 220 : 120);
+      }
+      document.querySelector('.demo-card').classList.add('done');
+      await sleep(3200); await waitVisible();
+    }
+  };
+  run();
+
+  // Chapters: reveal the slip-box map and start the printer when they come into view.
+  const once = (sel, cls, opts) => document.querySelectorAll(sel).forEach(el => new IntersectionObserver((es, o) => {
+    if (es[0].isIntersecting) { el.classList.add(cls); o.disconnect(); } }, opts || { threshold: 0.35 }).observe(el));
+  once('.zk', 'drawn'); once('.printer', 'run'); once('.typefan', 'open');
+
+  // Research into writing: the illustration follows the step being read.
   const stage = document.querySelector('.stage');
   const steps = [...document.querySelectorAll('.wstep')];
   const show = n => {
@@ -334,7 +396,6 @@
   };
   show(1);
   if (matchMedia('(max-width: 900px)').matches) {
-    // Phones and tablets: the drawing sits above the steps and plays through once when it comes into view.
     let played = false;
     const play = new IntersectionObserver(es => {
       if (played || !es.some(e => e.isIntersecting)) return;
@@ -348,23 +409,6 @@
     }, { rootMargin: '-45% 0px -45% 0px' });
     steps.forEach(s => io.observe(s));
   }
-
-  // Features: browse the cards by following links.
-  const fxData = JSON.parse(document.getElementById('fx-data').textContent);
-  const fxCard = document.querySelector('.fx-card');
-  const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const openCard = (id, fromUser) => {
-    const f = fxData[id]; if (!f) return;
-    fxCard.classList.remove('flip'); void fxCard.offsetWidth; fxCard.classList.add('flip');
-    fxCard.innerHTML = `<span class="corner">${id}</span><h3>${esc(f.t)}</h3><p>${esc(f.d)}</p>` +
-      (f.img ? `<div class="fx-img"><img src="images/${f.img}" alt=""></div>` : f.ex ? `<div class="fx-ex ruled"><span class="theme">${esc(f.ex.k)}</span><h3>${esc(f.ex.t)}</h3><p>${esc(f.ex.l)}</p></div>` : '') +
-      `<div class="fx-rel"><span>Related</span><ul>${f.rel.map(r => `<li><button type="button" data-f="${r}">${esc(fxData[r].t)}</button> <span class="ln">(${r})</span></li>`).join('')}</ul></div>`;
-    document.querySelectorAll('.fx-index button').forEach(b => b.toggleAttribute('aria-current', b.dataset.f === id));
-    if (fromUser && matchMedia('(max-width: 900px)').matches) fxCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  };
-  document.querySelector('.fx').addEventListener('click', e => {
-    const b = e.target.closest('button[data-f]'); if (b) openCard(b.dataset.f, true);
-  });
 </script>
 </body>
 </html>
