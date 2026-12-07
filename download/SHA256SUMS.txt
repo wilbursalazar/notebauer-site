@@ -1,3 +1,2 @@
 26ace92ce46101eab41611c07055181c9d13b2a0f0d92c2cfc74ce6883bff9cd  Notebauer-beta-macOS-arm64.zip
 276306f4422bc0ba146cee395e0889d295402ce8429df8589ca4cca1008a64bb  Notebauer-Clipper-Chrome.zip
-092a6e0995e5f6e18c916d66abb1f9ed1741cdec403b437e404815d233249995  Notebauer-prebeta-macOS-arm64.zip
