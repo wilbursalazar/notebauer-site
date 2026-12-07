@@ -1,3 +1,7 @@
-download/
+# Downloads the site links are committed (Hostinger deploys this repo as is); anything else in download/ stays local.
+download/*
+!download/Notebauer-beta-macOS-arm64.zip
+!download/Notebauer-Clipper-Chrome.zip
+!download/SHA256SUMS.txt
 _download-version/
 .DS_Store
