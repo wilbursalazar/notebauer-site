@@ -1,9 +1,10 @@
 #!/bin/sh
-# Pull the latest notebauer release into download/, check its checksums,
+# Pull the Swift notebauer release into download/, check its checksums,
 # and update the version shown in the footer. Run from anywhere.
 set -e
 cd "$(dirname "$0")"
-TAG=$(gh release view -R wilbursalazar/Notebauer --json tagName -q .tagName)
+# The Swift app's release (the universal app is now "Latest" and has other file names). Pass a tag to override.
+TAG=${1:-v1.14.2}
 gh release download "$TAG" -R wilbursalazar/Notebauer \
   -p 'Notebauer-Mac.zip' -p 'Notebauer-Clipper-LibreWolf.xpi' -p 'SHA256SUMS.txt' \
   -D download --clobber
