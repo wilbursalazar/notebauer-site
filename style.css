@@ -901,3 +901,11 @@ a.launch:hover { color: var(--plum-deep); transform: translateY(-2px); box-shado
 .platforms .os svg { width: 18px; height: 18px; flex: none; }
 .platforms a.os:hover { opacity: 1; text-decoration: underline; text-underline-offset: 3px; }
 .platforms .os.soon { opacity: .5; cursor: default; }
+
+/* New in the beta (06): tiles on teal, like the night facts */
+.ch-new .facts-new { row-gap: 28px; }
+.ch-new .facts h3 { color: var(--cream); font-size: 23px; }
+.ch-new .facts p { color: rgba(252, 246, 236, .84); font-size: 17px; }
+.ch-new .facts .icon { color: var(--saffron); width: 40px; height: 40px; }
+.ch-new .facts > div { padding: 26px; border-radius: 18px; background: rgba(255, 255, 255, .06); box-shadow: 0 0 0 1px rgba(255,255,255,.1) inset; }
+@media (max-width: 960px) and (min-width: 721px) { .ch-new .facts-new { grid-template-columns: repeat(2, 1fr); } }
