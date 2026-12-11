@@ -46,6 +46,7 @@
       <li><a href="#print">Print cards or PDFs</a></li>
       <li><a href="#math">Math and diagrams</a></li>
       <li><a href="#appearance">Appearance and files</a></li>
+      <li><a href="#addons">Flashcards and add-ons</a></li>
       <li><a href="#reading">Further reading</a></li>
     </ol>
     <div class="dl"><a class="btn small" href="https://github.com/wilbursalazar/notebauer-site/releases/latest/download/Notebauer-mac-arm64.dmg">Download for Mac</a></div>
@@ -157,12 +158,23 @@
 
     <section id="appearance">
       <h2><span class="n">8</span>Appearance and local files</h2>
-      <p>Choose a look in Settings: System, Pencil, Paper, Fog, Slate, Midnight or Harbor. Interface zoom (<kbd>⌘+</kbd>, <kbd>⌘−</kbd>, <kbd>⌘0</kbd>) changes the size of the on-screen controls; the preview and printed card have their own size settings.</p>
+      <p>Choose a look in Settings: System, Pencil, Paper, Fog, Slate, Midnight, Harbor or Vespers. More themes, and CSS snippets such as <em>Vespers Candlelight</em>, are in the <a href="library.html">Library</a>. Interface zoom (<kbd>⌘+</kbd>, <kbd>⌘−</kbd>, <kbd>⌘0</kbd>) changes the size of the on-screen controls; the preview and printed card have their own size settings.</p>
       <p>Your vault holds your Markdown files, manuscripts and attachments. Editing and typesetting happen on your Mac, and vault snapshots can be restored from Settings. The browser clipper and Zotero talk only to their own sources.</p>
     </section>
 
+    <section id="addons">
+      <h2><span class="n">9</span>Flashcards, Debate and Send to notebauer</h2>
+      <p>Add-ons come with the app and stay hidden until you switch them on in <strong>Settings → Add-ons</strong>. Each puts an icon in the sidebar.</p>
+      <ul>
+        <li><strong>Flashcards</strong> turns cards into spaced-repetition reviews, as in Anki. Write the question, then a line with <code>%% back %%</code>, then the answer; or hide words for a cloze card, like <code>Nicaea met in {{c1::325}}</code>. A card’s folder is its deck (or set <code>deck:</code> in its frontmatter). Add <code>flashcard: reverse</code> to be asked both ways, or <code>flashcard: typed</code> to type the answer. Press <kbd>Space</kbd> to show the answer and <kbd>1</kbd>–<kbd>4</kbd> for Again, Hard, Good or Easy; reviews are scheduled with FSRS. <strong>Print</strong> puts each question and its answer on facing pages: print double-sided, flipping on the short edge.</li>
+        <li><strong>Debate</strong> builds an argument map: a resolution, AFF and DEF points, and the objections, evidence, arguments and replies under each. Every point is an ordinary card in the vault’s Debate folder, numbered by where it sits (AFF-01, AFF-01-OB-02).</li>
+        <li><strong>Send to notebauer</strong> (Mac): in Finder, right-click a Markdown, text or HTML file and choose <strong>Quick Actions → Send to notebauer</strong>. It’s copied into your vault as a card, HTML turned into Markdown; the original stays where it is.</li>
+        <li><strong>Maps</strong> are free-form mind maps of cards and quick ideas; <strong>⋯ → Print Map…</strong> prints the whole map on one page.</li>
+      </ul>
+    </section>
+
     <section id="reading">
-      <h2><span class="n">9</span>Further reading</h2>
+      <h2><span class="n">10</span>Further reading</h2>
       <ul>
         <li>Johannes F. K. Schmidt, <a href="https://www.uni-bielefeld.de/fakultaeten/soziologie/forschung/luhmann-archiv/pdf/jschmidt_niklas-luhmanns-card-index_-sociologica_2018_12-1.pdf">“Niklas Luhmann’s Card Index”</a>.</li>
         <li>Umberto Eco, <a href="https://mitpress.mit.edu/9780262527132/how-to-write-a-thesis/"><em>How to Write a Thesis</em></a>, especially the chapters on index cards and the work plan.</li>
