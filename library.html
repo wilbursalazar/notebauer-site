@@ -73,7 +73,7 @@
 <section class="lib-section" id="decks">
   <div class="wrap">
     <div class="lib-head"><h2>Decks</h2></div>
-    <p class="lib-note">Shared study decks for the Study add-on: two-sided cards you can review on screen or print double-sided on 3×5.</p>
+    <p class="lib-note">Shared study decks for the Flashcards add-on: two-sided cards you can review on screen or print double-sided on 3×5.</p>
     <div class="lib-list" id="deck-list"><p class="lib-empty">Loading…</p></div>
   </div>
 </section>
@@ -187,7 +187,7 @@
     if (!addons.length) addonList.innerHTML = '<p class="lib-empty">No add-ons yet.</p>';
     const deckList = document.getElementById('deck-list');
     deckList.replaceChildren(...decks.map(deckRow));
-    if (!decks.length) deckList.innerHTML = '<p class="lib-empty">Shared decks arrive with the Study add-on. When it’s out, you’ll be able to share yours here.</p>';
+    if (!decks.length) deckList.innerHTML = '<p class="lib-empty">Shared decks arrive with the Flashcards add-on. When it’s out, you’ll be able to share yours here.</p>';
     if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
     const target = location.hash && document.querySelector(location.hash);
     if (target && target.classList.contains('lib-card')) target.classList.add('flash');
