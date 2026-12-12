@@ -33,8 +33,8 @@
   <div class="wrap">
     <div class="kicker">Library</div>
     <h1>Themes, add-ons and decks.</h1>
-        <p class="lede">Browse free themes and study decks, discover the add-ons included with notebauer, and see which integrations are planned next.</p>
-<div class="cta-row">
+    <p class="lede">Browse free themes and study decks, discover the add-ons included with notebauer, and see which integrations are planned next.</p>
+    <div class="cta-row">
       <a class="btn" href="theme-maker.html">Make a theme</a>
       <a class="text-link" href="#share">How sharing works →</a>
     </div>
@@ -64,7 +64,7 @@
 
 <section class="lib-section band" id="addons">
   <div class="wrap">
-        <div class="lib-head">
+    <div class="lib-head">
       <h2>Add-ons</h2>
       <a href="#phase-2">Phase 2 roadmap</a>
     </div>
@@ -101,7 +101,7 @@
         </article>
       </div>
     </section>
-div>
+  </div>
 </section>
 
 <section class="lib-section" id="decks">
@@ -228,8 +228,8 @@ div>
   }).catch(error => {
     const message = `<p class="lib-empty">Couldn’t load the Library (${NB.esc(error.message)}). You can browse it on <a href="https://github.com/${NB.REPO}">GitHub</a>.</p>`;
     grid.innerHTML = message;
-        document.getElementById('addon-list').innerHTML = `<p class="lib-empty">Couldn’t load the included add-ons. <a href="https://github.com/${NB.REPO}/tree/main/addons">Browse them on GitHub</a>.</p>`;
-document.getElementById('deck-list').innerHTML = '';
+    document.getElementById('addon-list').innerHTML = `<p class="lib-empty">Couldn’t load the included add-ons. <a href="https://github.com/${NB.REPO}/tree/main/addons">Browse them on GitHub</a>.</p>`;
+    document.getElementById('deck-list').innerHTML = '';
   });
 </script>
 </body>
