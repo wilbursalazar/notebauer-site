@@ -6,9 +6,8 @@ const NB = (() => {
   const LICENSES = ['CC0-1.0', 'CC-BY-4.0', 'CC-BY-SA-4.0', 'MIT'];
   const REQUIRED = ['background', 'gradientEnd', 'text', 'accent', 'onAccent'];
   const OPTIONAL = ['sidebar', 'heading', 'symbols', 'selection'];
-  const RESERVED = new Set(['pencil', 'paper', 'fog', 'midnight', 'slate', 'harbor', 'inkwell', 'system', 'light', 'dark',
-    'porcelain', 'dawn', 'sage', 'charcoal', 'corinth', 'cossack', 'aizome', 'terracotta', 'lapis', 'madder', 'ink-gold',
-    'graphite', 'deep-teal', 'umber-sky', 'notebauer']);
+  const RESERVED = new Set([
+    'lauds', 'oxford', 'rome', 'tokyo', 'ito', 'quartz', 'andromeda', 'vespertine', 'oxford-night', 'rome-night', 'tokyo-night', 'ito-night', 'quartz-night', 'andromeda-night', 'system', 'notebauer', 'paper', 'light', 'porcelain', 'dawn', 'cairo', 'vellum', 'pencil', 'fog', 'sage', 'corinth', 'cossack', 'aizome', 'terracotta', 'lapis', 'madder', 'dark', 'umbra', 'midnight', 'inkwell', 'slate', 'graphite', 'ink-gold', 'deep-teal', 'umber-sky', 'harbor', 'charcoal', 'vespers', 'cairo-night']);
   const HEX = /^#[0-9A-Fa-f]{6}$/;
 
   const hexValue = v => (typeof v === 'string' && HEX.test(v)) ? parseInt(v.slice(1), 16) : null;
