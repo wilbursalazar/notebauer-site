@@ -11,7 +11,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#fcf6ec">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
 
@@ -33,7 +33,7 @@
   <div class="wrap">
     <div class="kicker">Library</div>
     <h1>Themes, add-ons and decks.</h1>
-    <p class="lede">Free for everyone, made by notebauer and by the people who use it. Every item is checked before it appears here, and every one is open.</p>
+    <p class="lede">Browse free themes and study decks, discover the add-ons included with notebauer, and see which integrations are planned next.</p>
     <div class="cta-row">
       <a class="btn" href="theme-maker.html">Make a theme</a>
       <a class="text-link" href="#share">How sharing works →</a>
@@ -64,9 +64,43 @@
 
 <section class="lib-section band" id="addons">
   <div class="wrap">
-    <div class="lib-head"><h2>Add-ons</h2></div>
-    <p class="lib-note">Add-ons are features made by notebauer. They come with the app and stay out of the way until you switch them on in <em>Settings ▸ Add-ons</em>.</p>
+    <div class="lib-head">
+      <h2>Add-ons</h2>
+      <a href="#phase-2">Phase 2 roadmap</a>
+    </div>
+    <p class="lib-note">Turn on included add-ons in <em>Settings ▸ Add-ons</em>.</p>
     <div class="lib-list" id="addon-list"><p class="lib-empty">Loading…</p></div>
+
+    <section class="lib-roadmap" id="phase-2" aria-labelledby="phase-2-heading">
+      <h3 id="phase-2-heading">Phase 2 integrations</h3>
+      <p class="lib-note">Planned for future releases.</p>
+      <div class="lib-grid">
+        <article class="lib-row">
+          <div class="lib-title"><h4>Pandoc</h4><span class="badge">Essential</span></div>
+          <p class="lib-desc">Convert documents and export manuscripts from Exposition as Word, EPUB, or HTML.</p>
+        </article>
+        <article class="lib-row">
+          <div class="lib-title"><h4>Instapaper</h4><span class="badge">Essential</span></div>
+          <p class="lib-desc">Sync saved articles and highlights into your vault, with each highlight linked to its source article.</p>
+        </article>
+        <article class="lib-row">
+          <div class="lib-title"><h4>Readwise</h4><span class="badge">Essential</span></div>
+          <p class="lib-desc">Import highlights from the reading platforms you’ve connected to Readwise, grouped by book or article.</p>
+        </article>
+        <article class="lib-row">
+          <div class="lib-title"><h4>Open Library</h4><span class="badge">Essential</span></div>
+          <p class="lib-desc">Enter an ISBN to look up a book’s edition and fill in its title, author, publisher, and publication date when available.</p>
+        </article>
+        <article class="lib-row">
+          <div class="lib-title"><h4>Wikipedia</h4><span class="badge quiet">Medium</span></div>
+          <p class="lib-desc">Look up a topic while researching and save a link to the relevant article on a research card.</p>
+        </article>
+        <article class="lib-row">
+          <div class="lib-title"><h4>Notion / Excel</h4><span class="badge quiet">Medium</span></div>
+          <p class="lib-desc">Import and export Notion pages and databases via Markdown and CSV, and exchange tabular data with Excel via CSV.</p>
+        </article>
+      </div>
+    </section>
   </div>
 </section>
 
@@ -194,7 +228,7 @@
   }).catch(error => {
     const message = `<p class="lib-empty">Couldn’t load the Library (${NB.esc(error.message)}). You can browse it on <a href="https://github.com/${NB.REPO}">GitHub</a>.</p>`;
     grid.innerHTML = message;
-    document.getElementById('addon-list').innerHTML = '';
+    document.getElementById('addon-list').innerHTML = `<p class="lib-empty">Couldn’t load the included add-ons. <a href="https://github.com/${NB.REPO}/tree/main/addons">Browse them on GitHub</a>.</p>`;
     document.getElementById('deck-list').innerHTML = '';
   });
 </script>
