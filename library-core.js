@@ -7,7 +7,7 @@ const NB = (() => {
   const REQUIRED = ['background', 'gradientEnd', 'text', 'accent', 'onAccent'];
   const OPTIONAL = ['sidebar', 'heading', 'symbols', 'selection'];
   const RESERVED = new Set([
-    'lauds', 'oxford', 'rome', 'tokyo', 'ito', 'quartz', 'andromeda', 'vespertine', 'oxford-night', 'rome-night', 'tokyo-night', 'ito-night', 'quartz-night', 'andromeda-night', 'system', 'notebauer', 'paper', 'light', 'porcelain', 'dawn', 'cairo', 'vellum', 'pencil', 'fog', 'sage', 'corinth', 'cossack', 'aizome', 'terracotta', 'lapis', 'madder', 'dark', 'umbra', 'midnight', 'inkwell', 'slate', 'graphite', 'ink-gold', 'deep-teal', 'umber-sky', 'harbor', 'charcoal', 'vespers', 'cairo-night']);
+    'notebauer', 'matutine', 'oxford', 'rome', 'tokyo', 'ito', 'quartz', 'notebauer-night', 'vespertine', 'oxford-night', 'rome-night', 'tokyo-night', 'ito-night', 'quartz-night', 'system', 'paper', 'light', 'porcelain', 'dawn', 'cairo', 'vellum', 'pencil', 'fog', 'sage', 'corinth', 'cossack', 'aizome', 'terracotta', 'lapis', 'madder', 'dark', 'umbra', 'midnight', 'inkwell', 'slate', 'graphite', 'ink-gold', 'deep-teal', 'umber-sky', 'harbor', 'charcoal', 'vespers', 'cairo-night', 'lauds', 'andromeda', 'andromeda-night']);
   const HEX = /^#[0-9A-Fa-f]{6}$/;
 
   const hexValue = v => (typeof v === 'string' && HEX.test(v)) ? parseInt(v.slice(1), 16) : null;
