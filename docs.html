@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guide — notebauer</title>
 <meta name="description" content="How to use notebauer: vaults, capturing and citing, addresses and links, boards and manuscripts, printing 3×5 cards, and math and diagrams.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#fcf6ec">
 <link rel="stylesheet" href="style.css?v=25">
@@ -95,12 +96,12 @@
       </div>
 
       <h3>Browser clipper</h3>
-      <p>Open notebauer once so macOS knows how to hand it clips. Then select text on a web page and use the <strong>Notebauer Research Clipper</strong>. notebauer opens the clip for you to review, and can save a PDF copy of the page in the vault’s Attachments folder.</p>
+      <p>The clipper comes with notebauer. In <strong>Settings → General → Browser Clipper</strong>, turn on <strong>Accept clips from a paired browser</strong> and choose <strong>Show Extension Folder</strong>. Load the extension once:</p>
       <ul>
-        <li><strong>Chrome:</strong> open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, and load the Chrome extension folder with <strong>Load unpacked</strong>.</li>
-        <li><strong>LibreWolf:</strong> download the clipper add-on (it will come with the app), open <code>about:addons</code>, and choose <strong>Install Add-on From File…</strong> from the gear menu. LibreWolf must allow unsigned extensions.</li>
-        <li><strong>Firefox:</strong> to try it, open <code>about:debugging</code>, choose <strong>This Firefox → Load Temporary Add-on</strong>, and select the extension’s <code>manifest.json</code>.</li>
+        <li><strong>Chrome, Edge, Brave or Arc:</strong> open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, choose <strong>Load unpacked</strong> and pick the <code>chromium</code> folder.</li>
+        <li><strong>Firefox:</strong> open <code>about:debugging</code>, choose <strong>This Firefox → Load Temporary Add-on</strong>, and select <code>manifest.json</code> in the <code>firefox</code> folder.</li>
       </ul>
+      <p>Paste the pairing code from Settings into the extension. Then right-click any page and choose <strong>Notebauer → Clip Page</strong> or <strong>Clip Selection</strong>; the clip arrives as a card for you to review.</p>
     </section>
 
     <section id="link">
@@ -109,6 +110,7 @@
         <li>Type <code>[[</code> to link to another card, and <kbd>⌘</kbd>-click a link to open it. Linking to a title that doesn’t exist yet can create a Quick card for it. See what points to a card under <strong>Backlinks</strong>.</li>
         <li><strong>Continue</strong> files the next card in the same sequence, such as <code>21/1 → 21/2</code>. <strong>Branch</strong> goes one level deeper, such as <code>21/1 → 21/1a</code>. Browse the whole order with <strong>Card → Numbered Tree</strong>.</li>
         <li><strong>Quick Open</strong> (<kbd>⌘K</kbd>) finds cards by title, address or text. <strong>Open Beside</strong> in a tab’s context menu keeps two cards visible and editable.</li>
+        <li><strong>Copy Deep Link</strong> (right-click a card, or the Card menu) copies a <code>notebauer://card/…</code> link. Paste it into a calendar, a task app or another document: clicking it opens that card in notebauer, even after it’s renamed or moved.</li>
         <li>Right-click a card and choose <strong>Add to Index…</strong> to file it under a subject. The Index can print subject cards too.</li>
         <li>Turn on <strong>Themes</strong> in Settings to use each card’s first tag as its theme, which can also print as a small label in the corner.</li>
       </ul>
