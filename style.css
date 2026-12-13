@@ -524,6 +524,8 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .lib-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 10px; }
 .lib-head h2, .lib-h2 { font-size: clamp(30px, 3.6vw, 40px); letter-spacing: -.02em; }
 .lib-h2 { margin-bottom: 18px; }
+.lib-h3 { font: 600 20px/1.25 var(--sans); margin: 8px 0 8px; }
+#community-addons { margin-top: 44px; }
 .lib-note { font: 15px/1.55 var(--sans); color: var(--muted); margin-bottom: 28px; max-width: 70ch; }
 .lib-filters { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { font: 14px/1 var(--sans); color: var(--ink-soft); background: var(--card); border: 1px solid var(--rule); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
