@@ -1,5 +1,5 @@
 {
-  "version": "1.0.16",
-  "notes": "Import your Anki decks (Notes in Plain Text export), and three study decks in the Library: Early Christianity, the 73-book canon and the 21 ecumenical councils.",
+  "version": "1.0.20",
+  "notes": "Settings by category with search, PDF search, bookmarks and exact highlight return, drag PDFs into projects, tabs and places restored, File History, foldable manuscripts, a print review, and Writer's and Researcher's Workshops in the Library.",
   "url": "https://notebauer.com/#download"
 }
