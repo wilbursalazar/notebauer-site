@@ -1,5 +1,5 @@
 {
-  "version": "1.0.28",
-  "notes": "Maps replace Boards (connect, group and send cards to a manuscript), books of chapters with Compile Book, full-page web clips, Moscow, Athens, Tokyo and New York themes, a calmer Notebauer by day and a new Notebauer Night, and many fixes.",
+  "version": "1.0.29",
+  "notes": "Writing is now called Exposition and books are manuscripts; the Research Desk in Researcher's Workshop shows each chapter's progress and unused research, what every source says on a theme, and every source cited; to-do checkboxes stay put while you type.",
   "url": "https://notebauer.com/#download"
 }
