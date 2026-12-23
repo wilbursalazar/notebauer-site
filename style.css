@@ -912,6 +912,21 @@ a.launch:hover { color: var(--plum-deep); transform: translateY(-2px); box-shado
 .ch-new .facts > div { padding: 26px; border-radius: 18px; background: rgba(255, 255, 255, .06); box-shadow: 0 0 0 1px rgba(255,255,255,.1) inset; }
 @media (max-width: 960px) and (min-width: 721px) { .ch-new .facts-new { grid-template-columns: repeat(2, 1fr); } }
 
-/* ---------- download page: the logo and the link ---------- */
-.get { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 44px; padding: 24px; }
-.get img { width: 228px; height: auto; }
+/* ---------- download page: the logo and the link, on a stack of cards ---------- */
+.get { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 40px 24px; overflow: hidden;
+  background: radial-gradient(90% 80% at 50% 0%, #5d3a56 0%, var(--plum) 45%, var(--plum-deep) 100%); }
+.get-stack { position: relative; width: min(560px, 86vw); aspect-ratio: 5 / 3; }
+.get-stack::before, .get-stack::after, .get-card { position: absolute; inset: 0; border-radius: 8px; box-shadow: 0 24px 60px rgba(0,0,0,.34); }
+.get-stack::before, .get-stack::after { content: ""; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
+.get-stack::before { background: var(--saffron); transform: rotate(-6deg) translate(-10px, 8px); }
+.get-stack::after { background: var(--lavender); transform: rotate(4deg) translate(9px, 4px); }
+.get-card { z-index: 1; display: grid; grid-template-rows: 47% 53%; place-items: center; overflow: hidden;
+  background: linear-gradient(rgba(232,119,90,.8), rgba(232,119,90,.8)) 0 47% / 100% 2px no-repeat,
+    repeating-linear-gradient(transparent 0 calc(25% - 1px), rgba(30,106,110,.16) calc(25% - 1px) 25%) 0 100% / 100% 53% no-repeat, var(--card); }
+.get-card > :first-child { padding-top: 8px; }
+.get-card img { width: min(330px, 58vw); height: auto; }
+.get-card .btn { font-size: 18px; padding: 16px 30px; border-radius: 12px; }
+.get-stack:hover::before { transform: rotate(-9deg) translate(-20px, 10px); }
+.get-stack:hover::after { transform: rotate(7deg) translate(19px, 6px); }
+@media (max-width: 480px) { .get-card .btn { font-size: 16px; padding: 12px 22px; } }
+@media (prefers-reduced-motion: reduce) { .get-stack::before, .get-stack::after { transition: none; } }
