@@ -293,6 +293,23 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .toc li a:hover { color: var(--ink); }
 .toc li a.active { color: var(--ink); border-left-color: var(--accent); }
 .toc .dl { margin-top: 28px; }
+.toc { max-height: calc(100vh - 120px); overflow-y: auto; }
+.toc summary { list-style: none; font-weight: 600; margin-bottom: 14px; cursor: pointer; }
+.toc summary::-webkit-details-marker { display: none; }
+.toc .part { margin: 18px 0 8px; font-size: 11px; }
+.toc li a { padding-top: 4px; padding-bottom: 4px; }
+.part-title { font: 600 12px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 24px 0 24px; padding-top: 28px; border-top: 1px solid var(--rule); }
+.part-title:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+.prose section { scroll-margin-top: 88px; }
+.prose h3[id] { scroll-margin-top: 96px; }
+.shot { margin: 16px 0 28px; }
+.epi { margin: 0 0 28px; padding: 0 0 0 20px; border-left: 2px solid var(--accent); }
+.epi p { font-size: 22px; font-style: italic; line-height: 1.4; margin: 0 0 6px; }
+.epi cite { font: 15px/1.4 var(--sans); color: var(--muted); }
+.prose .keys td:first-child { font-style: normal; white-space: normal; }
+.prose .keys td:last-child { text-align: right; white-space: nowrap; }
+.faq dt { font-weight: 600; margin-top: 18px; }
+.faq dd { margin: 4px 0 0; }
 
 .prose { max-width: 720px; }
 .prose section { padding: 0 0 56px; }
@@ -321,9 +338,11 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
   .facts { grid-template-columns: 1fr; gap: 28px; }
   .steps .wide { grid-column: auto; }
   .docs { grid-template-columns: 1fr; gap: 24px; }
-  .toc { position: static; }
-  .toc ol { display: flex; flex-wrap: wrap; gap: 6px 0; border: 0; }
-  .toc li a { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 12px; margin: 0 6px 0 0; }
+  .toc { position: static; max-height: none; border: 1px solid var(--rule); border-radius: 6px; padding: 14px 16px; }
+  .toc summary { margin: 0; }
+  .toc summary::after { content: "+"; float: right; }
+  .toc details[open] summary::after { content: "−"; }
+  .toc li a { padding-top: 8px; padding-bottom: 8px; }
   .toc .dl { display: none; }
   .wf-grid { grid-template-columns: 1fr; gap: 0; }
   .wf-stage-wrap { display: contents; }

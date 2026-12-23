@@ -1,5 +1,5 @@
 {
-  "version": "1.0.38",
-  "notes": "Fewer repeated icons: Flashcards is in the top bar only, Unfiled has its own symbol, and a card’s flashcard commands are in the ⋯ menu. New in 1.0.37: Flashcards is part of notebauer, and you can make a card from any words you select.",
+  "version": "1.0.39",
+  "notes": "The controller icon is back in Flashcards, and its lines light up when a controller is connected. A small pen nib marks Expositions in search and Go to Card.",
   "url": "https://notebauer.com/#download"
 }
