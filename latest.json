@@ -1,5 +1,5 @@
 {
-  "version": "1.0.30",
-  "notes": "Zotero Highlights brings the passages you marked in Zotero into a card, quoted and cited; the Zettelkasten map keeps up with new cards and refreshes can be undone; manuscripts keep their chapter order; sidebar fixes and a new icon.",
+  "version": "1.0.31",
+  "notes": "A plugin for Zotero 10: make cards, cite and see your cards without leaving Zotero (Settings > Reader & Zotero). Also fixes Zotero highlights not appearing in Notebauer with the current Zotero.",
   "url": "https://notebauer.com/#download"
 }
