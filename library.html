@@ -78,7 +78,7 @@
 <section class="lib-section" id="decks">
   <div class="wrap">
     <div class="lib-head"><h2>Decks</h2></div>
-    <p class="lib-note">Study decks for the Flashcards add-on. Download one, unzip it into your vault, and its folder appears in Flashcards as a deck. Review on screen, or print double-sided on 3×5. <a href="https://github.com/wilbursalazar/notebauer-library/tree/main/decks">Share your own</a>.</p>
+    <p class="lib-note">Study decks for Flashcards. Download one, unzip it into your vault, and its folder appears in Flashcards as a deck. Review on screen, or print double-sided on 3×5. <a href="https://github.com/wilbursalazar/notebauer-library/tree/main/decks">Share your own</a>.</p>
     <div class="lib-list" id="deck-list"><p class="lib-empty">Loading…</p></div>
   </div>
 </section>
@@ -220,7 +220,7 @@
     if (!addons.length) addonList.innerHTML = '<p class="lib-empty">No add-ons yet.</p>';
     const deckList = document.getElementById('deck-list');
     deckList.replaceChildren(...decks.map(deckRow));
-    if (!decks.length) deckList.innerHTML = '<p class="lib-empty">Shared decks for the Flashcards add-on are coming next: you’ll be able to share yours here.</p>';
+    if (!decks.length) deckList.innerHTML = '<p class="lib-empty">Shared decks for Flashcards are coming next: you’ll be able to share yours here.</p>';
     if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
     const target = location.hash && document.querySelector(location.hash);
     if (target && target.classList.contains('lib-card')) target.classList.add('flash');
