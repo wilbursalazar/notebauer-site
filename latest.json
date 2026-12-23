@@ -1,5 +1,5 @@
 {
-  "version": "1.0.33",
-  "notes": "Flashcards is rebuilt. Import Anki decks as they are, mixed card types, pictures, recordings and progress included, with a preview first. Decks are folders, edits show while you study, and any card can become a flashcard. Also a calmer sidebar, and new icons for Exposition and Media.",
+  "version": "1.0.35",
+  "notes": "Make flashcards from anything you select, in cards, PDFs, books and web pages. A new browser clipper shows what it will save, keeps your highlights and adds straight to your cards. Debate now reads from the top down. If you use the clipper, press Reload on it in your browser’s extensions page.",
   "url": "https://notebauer.com/#download"
 }
