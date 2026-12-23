@@ -2,6 +2,7 @@
 download/*
 !download/Notebauer-beta-macOS-arm64.zip
 !download/Notebauer-Clipper-Chrome.zip
+!download/Notebauer-Clipper.zip
 !download/SHA256SUMS.txt
 _download-version/
 .DS_Store

@@ -1,5 +1,5 @@
 {
-  "version": "1.0.35",
-  "notes": "Make flashcards from anything you select, in cards, PDFs, books and web pages. A new browser clipper shows what it will save, keeps your highlights and adds straight to your cards. Debate now reads from the top down. If you use the clipper, press Reload on it in your browser’s extensions page.",
+  "version": "1.0.36",
+  "notes": "Delete Deck now works on decks with cards in them: it asks first, then moves the flashcards to the Trash and leaves your own notes alone. New since 1.0.33: flashcards from anything you select, a new browser clipper, and a simpler Debate. If you use the clipper, press Reload on it in your browser’s extensions page.",
   "url": "https://notebauer.com/#download"
 }
