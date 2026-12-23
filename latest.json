@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
-  "notes": "Writing is now called Exposition and books are manuscripts; the Research Desk in Researcher's Workshop shows each chapter's progress and unused research, what every source says on a theme, and every source cited; to-do checkboxes stay put while you type.",
+  "version": "1.0.30",
+  "notes": "Zotero Highlights brings the passages you marked in Zotero into a card, quoted and cited; the Zettelkasten map keeps up with new cards and refreshes can be undone; manuscripts keep their chapter order; sidebar fixes and a new icon.",
   "url": "https://notebauer.com/#download"
 }
