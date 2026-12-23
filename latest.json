@@ -1,5 +1,5 @@
 {
-  "version": "1.0.37",
-  "notes": "Flashcards is now part of notebauer, with nothing to switch on. Select words in a clipping or any other card and choose Card to make a new card that quotes them, keeps the source and links back.",
+  "version": "1.0.38",
+  "notes": "Fewer repeated icons: Flashcards is in the top bar only, Unfiled has its own symbol, and a card’s flashcard commands are in the ⋯ menu. New in 1.0.37: Flashcards is part of notebauer, and you can make a card from any words you select.",
   "url": "https://notebauer.com/#download"
 }
