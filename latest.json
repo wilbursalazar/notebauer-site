@@ -1,5 +1,5 @@
 {
-  "version": "1.0.31",
-  "notes": "A plugin for Zotero 10: make cards, cite and see your cards without leaving Zotero (Settings > Reader & Zotero). Also fixes Zotero highlights not appearing in Notebauer with the current Zotero.",
+  "version": "1.0.32",
+  "notes": "New Source is now fully part of the app: look a source up by ISBN, DOI, arXiv ID or web address, and Notebauer tells you if you already have it. New sources are also saved as sources again, not Quick cards. Includes version 1.1.0 of the Zotero plugin.",
   "url": "https://notebauer.com/#download"
 }
