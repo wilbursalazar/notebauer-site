@@ -1,5 +1,5 @@
 {
-  "version": "1.0.44",
-  "notes": "Decks now sit at the side, with the main area for studying, and flashcards no longer mix with your notes. Also: picture flashcards, for covering parts of a map, chart or diagram.",
+  "version": "1.0.46",
+  "notes": "Pictures you drop or paste on a card now stay and show there, and ⌘-click opens any link or attachment. Media and Attachments are one list.",
   "url": "https://notebauer.com/#download"
 }
