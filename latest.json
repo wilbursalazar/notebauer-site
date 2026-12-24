@@ -1,5 +1,5 @@
 {
-  "version": "1.0.43",
-  "notes": "Picture flashcards: cover parts of a map, chart or diagram and be asked for them one at a time. Flashcards are also more compact, with many fixes, and Anki Image Occlusion notes now come in.",
+  "version": "1.0.44",
+  "notes": "Decks now sit at the side, with the main area for studying, and flashcards no longer mix with your notes. Also: picture flashcards, for covering parts of a map, chart or diagram.",
   "url": "https://notebauer.com/#download"
 }
