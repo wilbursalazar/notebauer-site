@@ -8,15 +8,15 @@
 <link rel="icon" href="favicon-32.png?v=n" sizes="32x32" type="image/png">
 <link rel="icon" href="favicon-64.png?v=n" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=n">
-<meta name="theme-color" content="#fcf6ec">
-<link rel="stylesheet" href="style.css?v=28">
+<meta name="theme-color" content="#1b1519">
+<link rel="stylesheet" href="style.css?v=29">
 </head>
-<body>
+<body class="dark">
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="./" aria-label="notebauer home">
-      <img src="images/brand/logo.svg?v=n" width="114" height="32" alt="notebauer"></a>
+      <img src="images/brand/logo-light.svg" width="114" height="32" alt="notebauer"></a>
     <nav class="nav">
       <a class="hide-sm" href="./#features">Features</a>
       <a href="docs.html" aria-current="page">Guide</a>
@@ -179,8 +179,8 @@
 <p>Select any words and a toolbar appears.</p>
 <div class="window shot"><img src="images/how-toolbar.jpg" width="1250" height="700" loading="lazy" alt="A sentence selected on a card about Darwin, with the toolbar above it"></div>
 <p>Choose what it holds in <strong>Settings → Editor</strong>. The usual keys work too: <kbd>⌘B</kbd> bold, <kbd>⌘I</kbd> italic, <kbd>⇧⌘H</kbd> highlight, and <kbd>⌘1</kbd> to <kbd>⌘3</kbd> for headings.</p>
-<h3>Move a line</h3>
-<p>Point at a line and drag the handle beside it.</p>
+<h3>Move a paragraph</h3>
+<p>Press <kbd>⌥↑</kbd> or <kbd>⌥↓</kbd> to move the paragraph or quotation you’re in, or everything you’ve selected. Or point at it and drag the handle beside it.</p>
 <h3>Add pictures and files</h3>
 <p>Drop a picture or a PDF on a card, or paste a picture. notebauer keeps a copy in your vault and leaves the original where it was. A picture shows on the card; a PDF becomes a link.</p>
 <ul>
@@ -266,17 +266,18 @@
 <li>Click the book. It opens beside your card. The first time, check the author and title so your cards can cite it.</li>
 <li>Select a passage and choose what to do with it.</li>
 </ol>
-<div class="window shot"><img src="images/how-reader.jpg" width="1250" height="700" loading="lazy" alt="Darwin’s Autobiography open beside a card. A passage is selected, with colours, Card, Flashcard and Cloze above it"></div>
+<div class="window shot"><img src="images/how-reader.jpg?v=1.0.52" width="1250" height="700" loading="lazy" alt="Darwin’s Autobiography open beside a card. A passage is selected, with colours, Card, Flashcard and Cloze above it"></div>
 <table>
 <thead><tr><th>Choose</th><th>What happens</th></tr></thead>
 <tbody>
-<tr><td>A colour</td><td>The passage is highlighted and listed below the page.</td></tr>
+<tr><td>A colour</td><td>The passage is highlighted. The Highlights button lists them all.</td></tr>
 <tr><td>Card</td><td>A card with the passage, its source and a link back to the place.</td></tr>
 <tr><td>Flashcard or Cloze</td><td>Something to study. See <a href="#flashcards">Flashcards</a>.</td></tr>
 <tr><td>Figure tool</td><td>In a PDF, drag a box around a picture to keep it.</td></tr>
 </tbody></table>
 <p>Then add a line of your own: the cursor is already waiting for it. When you move on, its first sentence becomes the card’s title. Eco counted the readings card as the most important one because it holds your comments as well as the author’s words.</p>
-<p>In an ebook, <strong>Aa</strong> changes the type, and <strong>Scroll</strong> or <strong>Pages</strong> changes how it turns. Choose which kind of card a passage makes with <strong>Card type</strong>.</p>
+<p>In an ebook, <strong>Aa</strong> changes the type and whether you scroll or turn pages. The <strong>⋯</strong> menu holds the rest: zoom, bookmarks, the citation, and which kind of card a passage makes.</p>
+<p>With an exposition open, <strong>Research</strong> and <strong>Reading</strong> at the top right switch between your cards and the book. The book keeps its page.</p>
     </section>
 
     <section id="zotero">
@@ -366,7 +367,7 @@
       <h2><span class="n">15</span>Write an essay or a book</h2>
 <blockquote class="epi"><p>…index cards are really the best kind of paper that I can use…</p><cite>Vladimir Nabokov, <em>Strong Opinions</em></cite></blockquote>
 <p>Nabokov wrote his novels on cards and rearranged them until they became the book. Ron Chernow has described putting his research on some 25,000 cards and ordering them in boxes before he writes. <strong>Exposition</strong> is where you do that: the draft on the left, its cards on the right.</p>
-<div class="window shot"><img src="images/how-exposition.jpg" width="1250" height="700" loading="lazy" alt="An essay called Thinking on Paper, with footnotes, beside a Research pane that keeps cards about Eco and Chernow under the heading Collecting"></div>
+<div class="window shot"><img src="images/how-exposition.jpg?v=1.0.52" width="1250" height="700" loading="lazy" alt="An essay called Thinking on Paper, with footnotes, beside a Research pane that keeps cards about Eco and Chernow under the heading Collecting. The cards already used are faint, with a check"></div>
 <h3>Document or manuscript?</h3>
 <ul>
 <li>A <strong>document</strong> is one file. Use it for an essay, a talk or an article.</li>
@@ -381,6 +382,17 @@
 <li>Write the section with its cards beside you. Right-click a card and choose <strong>Insert Passage</strong> for its words with their footnote, or <strong>Cite Card</strong> for the footnote alone.</li>
 <li>Cite as you go with <kbd>⇧⌘F</kbd> for Zotero.</li>
 </ol>
+<h3 id="quote">Quote a card without leaving the sentence</h3>
+<p>Press <kbd>⇧⌘K</kbd>, or type <kbd>/card</kbd>. Before you type a word, notebauer offers cards that share words with what you’re writing. Or type any words you remember from the card: its title, the passage or the author.</p>
+<div class="window shot"><img src="images/how-quote.jpg" width="1250" height="700" loading="lazy" alt="Quote a Card open over an essay. The sentence is about Nabokov, and the first card offered is Novels on index cards"></div>
+<p>Press <kbd>Return</kbd> to put the passage in with its footnote, or <kbd>⌥Return</kbd> for the footnote alone. You’re back in your sentence.</p>
+<h3>Shape the argument</h3>
+<ul>
+<li><strong>See what’s left.</strong> In the Research pane, cards already in your writing turn faint, with a check. <strong>⋯ → Hide Used Cards</strong> leaves the rest. Right-click a used card and choose <strong>Show in Writing</strong> to go to it.</li>
+<li><strong>Reorder.</strong> Move a paragraph with <kbd>⌥↑</kbd> and <kbd>⌥↓</kbd>. Drag a heading in the Research pane to move the whole section.</li>
+<li><strong>Cut.</strong> Footnotes renumber themselves, and a passage you delete takes its note with it.</li>
+<li><strong>Finish.</strong> <strong>Update Bibliography</strong>, in the menu at the top right, lists every work your footnotes cite.</li>
+</ul>
 <p>Press <kbd>⇧⌘↩</kbd> to hide everything but the page, and <kbd>Esc</kbd> to come back. The menu at the top right holds the rest: word goals, <strong>File History…</strong>, export and print.</p>
 <h3 id="desk">See what’s left to do</h3>
 <p>The <strong>Research Desk</strong> comes with <strong>Researcher’s Workshop</strong>, a free <a href="#addons">add-on</a>. It answers three questions.</p>
@@ -392,7 +404,7 @@
 <div class="window shot"><img src="images/how-desk.jpg" width="1250" height="700" loading="lazy" alt="The Research Desk’s Chapters view, with words, research used, sources and citations for each section"></div>
 <p>Themes is a small version of what Adler’s <em>Syntopicon</em> did for the Great Books, which he indexed under 102 ideas: it puts authors who never met side by side on one question.</p>
 <div class="window shot"><img src="images/how-themes.jpg" width="1250" height="700" loading="lazy" alt="The Themes view for #argument, with Darwin, Leibniz and Aquinas in three columns"></div>
-<p>With it on, type <kbd>@</kbd> to cite a source and page, and choose <strong>Update Bibliography</strong> when you’re done. <strong>Writer’s Workshop</strong>, another add-on, compares drafts and joins a manuscript’s chapters into one PDF with <strong>Compile Manuscript…</strong>.</p>
+<p>With it on, type <kbd>@</kbd> to cite a source and page. <strong>Writer’s Workshop</strong>, another add-on, compares drafts and joins a manuscript’s chapters into one PDF with <strong>Compile Manuscript…</strong>.</p>
     </section>
 
     <section id="math">
@@ -530,7 +542,7 @@
     <p class="part-title">Look it up</p>
     <section id="shortcuts">
       <h2><span class="n">22</span>Shortcuts</h2>
-<p>On Windows and Linux, press <kbd>Ctrl</kbd> for <kbd>⌘</kbd> and <kbd>Alt</kbd> for <kbd>⌥</kbd>.</p><h3>Everywhere</h3><table class="keys"><tbody><tr><td>Go to a card</td><td><kbd>⌘O</kbd></td></tr><tr><td>Search the library</td><td><kbd>⌥⌘F</kbd></td></tr><tr><td>New card</td><td><kbd>⌘N</kbd></td></tr><tr><td>Quick card from any app</td><td><kbd>⌃⌥Space</kbd></td></tr><tr><td>New source</td><td><kbd>⇧⌘B</kbd></td></tr><tr><td>New card from the same book</td><td><kbd>⇧⌘D</kbd></td></tr><tr><td>New exposition</td><td><kbd>⌥⌘N</kbd></td></tr><tr><td>New folder, or a new flashcard in Flashcards</td><td><kbd>⇧⌘N</kbd></td></tr><tr><td>Maps</td><td><kbd>⌥⌘B</kbd></td></tr><tr><td>Print</td><td><kbd>⌘P</kbd></td></tr><tr><td>Save as PDF</td><td><kbd>⇧⌘E</kbd></td></tr><tr><td>Reopen a closed tab</td><td><kbd>⇧⌘T</kbd></td></tr><tr><td>Settings</td><td><kbd>⌘,</kbd></td></tr></tbody></table><h3>On a card</h3><table class="keys"><tbody><tr><td>Bold, italic, underline</td><td><kbd>⌘B</kbd> <kbd>⌘I</kbd> <kbd>⌘U</kbd></td></tr><tr><td>Highlight</td><td><kbd>⇧⌘H</kbd></td></tr><tr><td>Strikethrough</td><td><kbd>⇧⌘X</kbd></td></tr><tr><td>Inline code</td><td><kbd>⌥⌘C</kbd></td></tr><tr><td>Heading 1, 2, 3</td><td><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd></td></tr><tr><td>Back to body text</td><td><kbd>⌥⌘0</kbd></td></tr><tr><td>Web link</td><td><kbd>⌘K</kbd></td></tr><tr><td>Cite from Zotero</td><td><kbd>⇧⌘F</kbd></td></tr><tr><td>Read from Zotero</td><td><kbd>⌥⌘R</kbd></td></tr><tr><td>Find</td><td><kbd>⌘F</kbd></td></tr><tr><td>Find and replace</td><td><kbd>⌥⇧⌘F</kbd></td></tr><tr><td>Show the Markdown</td><td><kbd>⌥⌘U</kbd></td></tr><tr><td>Continue a Zettel</td><td><kbd>⌥⌘↓</kbd></td></tr><tr><td>Branch a Zettel</td><td><kbd>⌥⌘→</kbd></td></tr><tr><td>Parent, first branch</td><td><kbd>⌃↑</kbd> <kbd>⌃↓</kbd></td></tr><tr><td>Previous, next neighbour</td><td><kbd>⌃←</kbd> <kbd>⌃→</kbd></td></tr></tbody></table><h3>Exposition</h3><table class="keys"><tbody><tr><td>Hide everything but the page</td><td><kbd>⇧⌘↩</kbd></td></tr><tr><td>Come back</td><td><kbd>Esc</kbd></td></tr></tbody></table><h3>Flashcards</h3><table class="keys"><tbody><tr><td>New flashcard</td><td><kbd>⇧⌘A</kbd></td></tr><tr><td>Hide words (cloze)</td><td><kbd>⇧⌘C</kbd></td></tr><tr><td>Save the flashcard</td><td><kbd>⌘↩</kbd></td></tr><tr><td>Show the answer</td><td><kbd>Space</kbd></td></tr><tr><td>Again, Hard, Good, Easy</td><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></td></tr><tr><td>Take back an answer</td><td><kbd>U</kbd></td></tr></tbody></table>
+<p>On Windows and Linux, press <kbd>Ctrl</kbd> for <kbd>⌘</kbd> and <kbd>Alt</kbd> for <kbd>⌥</kbd>.</p><h3>Everywhere</h3><table class="keys"><tbody><tr><td>Go to a card</td><td><kbd>⌘O</kbd></td></tr><tr><td>Search the library</td><td><kbd>⌥⌘F</kbd></td></tr><tr><td>New card</td><td><kbd>⌘N</kbd></td></tr><tr><td>Quick card from any app</td><td><kbd>⌃⌥Space</kbd></td></tr><tr><td>New source</td><td><kbd>⇧⌘B</kbd></td></tr><tr><td>New card from the same book</td><td><kbd>⇧⌘D</kbd></td></tr><tr><td>New exposition</td><td><kbd>⌥⌘N</kbd></td></tr><tr><td>New folder, or a new flashcard in Flashcards</td><td><kbd>⇧⌘N</kbd></td></tr><tr><td>Maps</td><td><kbd>⌥⌘B</kbd></td></tr><tr><td>Print</td><td><kbd>⌘P</kbd></td></tr><tr><td>Save as PDF</td><td><kbd>⇧⌘E</kbd></td></tr><tr><td>Reopen a closed tab</td><td><kbd>⇧⌘T</kbd></td></tr><tr><td>Settings</td><td><kbd>⌘,</kbd></td></tr></tbody></table><h3>On a card</h3><table class="keys"><tbody><tr><td>Bold, italic, underline</td><td><kbd>⌘B</kbd> <kbd>⌘I</kbd> <kbd>⌘U</kbd></td></tr><tr><td>Highlight</td><td><kbd>⇧⌘H</kbd></td></tr><tr><td>Strikethrough</td><td><kbd>⇧⌘X</kbd></td></tr><tr><td>Inline code</td><td><kbd>⌥⌘C</kbd></td></tr><tr><td>Heading 1, 2, 3</td><td><kbd>⌘1</kbd> <kbd>⌘2</kbd> <kbd>⌘3</kbd></td></tr><tr><td>Back to body text</td><td><kbd>⌥⌘0</kbd></td></tr><tr><td>Move a paragraph</td><td><kbd>⌥↑</kbd> <kbd>⌥↓</kbd></td></tr><tr><td>Web link</td><td><kbd>⌘K</kbd></td></tr><tr><td>Cite from Zotero</td><td><kbd>⇧⌘F</kbd></td></tr><tr><td>Read from Zotero</td><td><kbd>⌥⌘R</kbd></td></tr><tr><td>Find</td><td><kbd>⌘F</kbd></td></tr><tr><td>Find and replace</td><td><kbd>⌥⇧⌘F</kbd></td></tr><tr><td>Show the Markdown</td><td><kbd>⌥⌘U</kbd></td></tr><tr><td>Continue a Zettel</td><td><kbd>⌥⌘↓</kbd></td></tr><tr><td>Branch a Zettel</td><td><kbd>⌥⌘→</kbd></td></tr><tr><td>Parent, first branch</td><td><kbd>⌃↑</kbd> <kbd>⌃↓</kbd></td></tr><tr><td>Previous, next neighbour</td><td><kbd>⌃←</kbd> <kbd>⌃→</kbd></td></tr></tbody></table><h3>Exposition</h3><table class="keys"><tbody><tr><td>Quote a card</td><td><kbd>⇧⌘K</kbd></td></tr><tr><td>Hide everything but the page</td><td><kbd>⇧⌘↩</kbd></td></tr><tr><td>Come back</td><td><kbd>Esc</kbd></td></tr></tbody></table><h3>Flashcards</h3><table class="keys"><tbody><tr><td>New flashcard</td><td><kbd>⇧⌘A</kbd></td></tr><tr><td>Hide words (cloze)</td><td><kbd>⇧⌘C</kbd></td></tr><tr><td>Save the flashcard</td><td><kbd>⌘↩</kbd></td></tr><tr><td>Show the answer</td><td><kbd>Space</kbd></td></tr><tr><td>Again, Hard, Good, Easy</td><td><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> <kbd>4</kbd></td></tr><tr><td>Take back an answer</td><td><kbd>U</kbd></td></tr></tbody></table>
     </section>
 
     <section id="help">

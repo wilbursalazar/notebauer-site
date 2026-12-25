@@ -1,5 +1,5 @@
 {
-  "version": "1.0.49",
-  "notes": "From reading to writing with fewer steps: your thought names the card you make from a passage, New Idea turns a source into a numbered card, and inserting a card puts only the writing in your essay.",
+  "version": "1.0.52",
+  "notes": "Quote a Card: press Shift-Command-K mid-sentence, type any words you remember, and the passage goes in with its footnote. Research shows which cards you've used, paragraphs move whole, and footnotes keep up.",
   "url": "https://notebauer.com/#download"
 }
