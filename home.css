@@ -38,7 +38,8 @@
 .place:nth-of-type(even) > :first-child { order: 2; }
 .place:nth-of-type(even) { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
 .place .where { display: flex; align-items: center; gap: 12px; font: 600 14px/1 var(--sans); color: var(--muted); margin-bottom: 20px; }
-.place .where .ico { width: 44px; height: 44px; padding: 10px; border-radius: 12px; background: var(--night); color: var(--bone); }
+.place .where .ico { width: 44px; height: 44px; padding: 10px; border-radius: 12px; background: var(--mark); color: var(--night); }
+.lively .place:not(.seen) .where .ico { background: var(--night); color: var(--bone); }
 .place h3 { font-size: clamp(27px, 3vw, 37px); letter-spacing: -.015em; margin-bottom: 16px; }
 .place p { color: var(--ink-soft); margin: 0; }
 .place figure { margin: 0; }
@@ -49,6 +50,14 @@
 .papers img:nth-child(1) { transform: rotate(-6deg) translate(-2%, -4%); }
 .papers img:nth-child(2) { transform: rotate(4deg) translate(3%, -3%); }
 .papers img:last-child { position: relative; transform: rotate(-.8deg); }
+
+/* A touch of life as each place comes into view */
+.lively .place figure { opacity: 0; transform: translateY(34px); transition: opacity .7s, transform .9s cubic-bezier(.2, .8, .3, 1); }
+.lively .place.seen figure { opacity: 1; transform: none; }
+.lively .place .where .ico { transition: background .45s .35s, color .45s .35s, transform .5s .35s cubic-bezier(.3, 1.7, .5, 1); }
+.lively .place.seen .where .ico { background: var(--mark); color: var(--night); transform: rotate(-5deg); }
+.lively .papers img { transition: transform .9s .3s cubic-bezier(.2, .9, .3, 1.1); }
+.lively .place:not(.seen) .papers img { transform: none; }
 
 /* Three programs, or one */
 .apart ul { list-style: none; padding: 0; margin: 0 0 40px; font-size: clamp(25px, 3.4vw, 42px); line-height: 1.32; letter-spacing: -.015em; color: #8a8379; }
@@ -221,12 +230,12 @@ a.tile:hover { transform: translateY(-4px); color: inherit; }
 .home .mapping .opening-video { width: min(1320px, 100% - 48px); margin: 56px auto 32px; } .home .mapping .opening-video video { aspect-ratio: 1800 / 1032; }
 
 /* Cards already used turn faint */
-.left { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .left div { background: #fffefb; color: #5c5850; border-radius: 5px; padding: 13px 13px 12px; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; font: 13px/1.2 var(--sans); transition: background .5s var(--d), opacity .5s var(--d); }
-.left b { font: 16px/1.2 var(--serif); color: var(--ink); } .seen .left .gone { opacity: .17; } .left div:not(.gone) { --d: 2.1s; } .seen .left div:not(.gone) { background: var(--mark); }
+.leftover { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; } .leftover div { background: #fffefb; color: #5c5850; border-radius: 5px; padding: 13px 13px 12px; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; font: 13px/1.2 var(--sans); transition: background .5s var(--d), opacity .5s var(--d); }
+.leftover b { font: 16px/1.2 var(--serif); color: var(--ink); } .seen .leftover .gone { opacity: .17; } .leftover div:not(.gone) { --d: 2.1s; } .seen .leftover div:not(.gone) { background: var(--mark); }
 
 @media (max-width: 860px) {
   .home .zettel { height: 400vh; } .z-head { display: block; padding-top: 22px; } .z-head h2 { white-space: normal; } .z-head p { font-size: 17px; margin-top: 12px; } .z-view { margin-top: 14px; } .z-foot { padding-bottom: 16px; font-size: 13px; gap: 6px 20px; } .z-foot a { margin-left: 0; }
   .mapping .wrap p { font-size: 19px; } .home .mapping .opening-video { width: auto; margin: 36px 16px 24px; } .home .mapping .opening-video video { aspect-ratio: 960 / 932; }
-  .left { grid-template-columns: 1fr 1fr; } .left div { min-height: 84px; } .left div:nth-child(1) { display: none; }
+  .leftover { grid-template-columns: 1fr 1fr; } .leftover div { min-height: 84px; } .leftover div:nth-child(1) { display: none; }
 }
-@media (prefers-reduced-motion: reduce) { .z-card, .z-world path, .z-world g, .left div { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .z-card, .z-world path, .z-world g, .leftover div { transition: none !important; } }

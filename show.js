@@ -47,7 +47,8 @@
   if (still) wall.classList.add('still'); else { addEventListener('scroll', slide, { passive: true }); addEventListener('resize', slide); slide(); }
 
   const watch = new IntersectionObserver(seen => seen.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('seen'); watch.unobserve(entry.target); } }), { threshold: .3 });
-  document.querySelectorAll('.tile, .extras-list a').forEach(tile => watch.observe(tile));
+  document.querySelectorAll('.tile, .extras-list a, .place').forEach(tile => watch.observe(tile));
+  if (!still) document.getElementById('features').classList.add('lively');
 
   const tile = document.querySelector('.t-theme'), looks = [...tile.querySelectorAll('.swatches button')], light = tile.querySelector('.daynight');
   const wear = () => {
