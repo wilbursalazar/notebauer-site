@@ -1,18 +1,18 @@
 /* notebauer.com — Paper & cards */
 :root {
-  --paper: #fcf6ec;
-  --paper-deep: #f3eadb;
+  --paper: #f7f2e9;
+  --paper-deep: #ebe4d8;
   --card: #fffefb;
-  --ink: #2b1f29;
-  --ink-soft: #4d4049;
-  --muted: #7c6f77;
-  --rule: #e6dacb;
-  --accent: #442b3f;
-  --accent-deep: #2f1d2b;
+  --ink: #1a1d22;
+  --ink-soft: #4a4a4a;
+  --muted: #77726a;
+  --rule: #ddd5c8;
+  --accent: #1a1d22;
+  --accent-deep: #000;
   --red: #b4442e;
   --blue: #9dbbd8;
-  --shadow: 0 1px 2px rgba(68, 43, 63, .08), 0 8px 24px rgba(68, 43, 63, .12);
-  --shadow-lift: 0 2px 4px rgba(68, 43, 63, .10), 0 18px 40px rgba(68, 43, 63, .18);
+  --shadow: 0 1px 2px rgba(20, 23, 27, .08), 0 8px 24px rgba(20, 23, 27, .12);
+  --shadow-lift: 0 2px 4px rgba(20, 23, 27, .10), 0 18px 40px rgba(20, 23, 27, .18);
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
   --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -30,7 +30,7 @@ body {
   overflow-x: hidden;
 }
 img { max-width: 100%; height: auto; display: block; }
-a { color: inherit; text-decoration-color: rgba(68, 43, 63, .35); text-underline-offset: 3px; }
+a { color: inherit; text-decoration-color: rgba(20, 23, 27, .35); text-underline-offset: 3px; }
 a:hover { color: var(--accent); }
 h1, h2, h3 { font-weight: normal; line-height: 1.15; margin: 0; text-wrap: balance; }
 p { margin: 0 0 1em; text-wrap: pretty; }
@@ -47,7 +47,7 @@ kbd {
 /* ---------- header ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 10;
-  background: rgba(252, 246, 236, .9);
+  background: rgba(247, 242, 233, .92);
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color .2s;
@@ -68,10 +68,10 @@ kbd {
   background: var(--accent); color: var(--paper);
   font: 600 16px/1 var(--sans); text-decoration: none;
   padding: 15px 22px; border-radius: 10px;
-  box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 6px 16px rgba(68, 43, 63, .22);
+  box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 6px 16px rgba(20, 23, 27, .22);
   transition: transform .15s, box-shadow .15s, background .15s;
 }
-.btn:hover { color: var(--paper); background: var(--accent-deep); transform: translateY(-1px); box-shadow: 0 10px 22px rgba(68, 43, 63, .28); }
+.btn:hover { color: var(--paper); background: var(--accent-deep); transform: translateY(-1px); box-shadow: 0 10px 22px rgba(20, 23, 27, .28); }
 .btn svg { width: 18px; height: 18px; }
 .btn.small { padding: 9px 14px; font-size: 14px; border-radius: 8px; box-shadow: none; }
 .text-link { font: 16px/1 var(--sans); color: var(--ink-soft); text-decoration: none; }
@@ -115,7 +115,7 @@ section { padding: 88px 0; }
 /* app window */
 .window {
   border-radius: 12px; overflow: hidden;
-  box-shadow: 0 0 0 1px rgba(0,0,0,.18), 0 30px 70px rgba(68, 43, 63, .28), 0 8px 18px rgba(68, 43, 63, .14);
+  box-shadow: 0 0 0 1px rgba(0,0,0,.18), 0 30px 70px rgba(20, 23, 27, .28), 0 8px 18px rgba(20, 23, 27, .14);
   background: #1b1f24;
 }
 .desk { padding-top: 24px; }
@@ -273,7 +273,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 /* step 3+: each heading gathers its stack */
 .stage[data-step="3"] .cnt, .stage[data-step="4"] .cnt { opacity: 1; transform: none; }
 /* step 4: writing; the stack for the cursor's section comes forward */
-.stage[data-step="4"] .ms-sec.active .ms-h { background: linear-gradient(90deg, rgba(68, 43, 63, .08), transparent); }
+.stage[data-step="4"] .ms-sec.active .ms-h { background: linear-gradient(90deg, rgba(20, 23, 27, .08), transparent); }
 .stage[data-step="4"] .ms-sec.active .cnt { background: var(--accent); }
 .sc::after { content: ""; position: absolute; inset: 0; background: var(--paper-deep); opacity: 0; transition: opacity .4s; pointer-events: none; }
 .stage[data-step="4"] .sc[data-sec="a"]::after, .stage[data-step="4"] .sc[data-sec="c"]::after { opacity: .6; }
@@ -374,7 +374,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 
 /* ---------- brand ---------- */
 .brand img { height: 38px; width: auto; }
-.appicon { width: 64px; height: 64px; filter: drop-shadow(0 6px 12px rgba(68, 43, 63, .25)); }
+.appicon { width: 64px; height: 64px; filter: drop-shadow(0 6px 12px rgba(20, 23, 27, .25)); }
 @media (max-width: 640px) {
   .brand img { height: 32px; }
   .appicon { width: 52px; height: 52px; }
@@ -398,7 +398,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .wf-sources li { margin-bottom: 8px; break-inside: avoid; }
 .wf-sources li::marker { color: var(--accent); }
 .btn.soon { cursor: default; background: var(--accent); opacity: .92; }
-.btn.soon:hover { transform: none; background: var(--accent); box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 6px 16px rgba(68, 43, 63, .22); }
+.btn.soon:hover { transform: none; background: var(--accent); box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 6px 16px rgba(20, 23, 27, .22); }
 .btn.small.soon:hover { box-shadow: none; }
 
 /* ---------- centered section heads ---------- */
@@ -424,7 +424,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .tile {
   background: var(--card); border-radius: 12px; padding: 22px 20px 20px;
-  box-shadow: 0 1px 0 rgba(68, 43, 63, .04), 0 0 0 1px var(--rule);
+  box-shadow: 0 1px 0 rgba(20, 23, 27, .04), 0 0 0 1px var(--rule);
   transition: transform .2s, box-shadow .2s;
 }
 .tile:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
@@ -458,7 +458,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 /* ---------- printed-card look (like the app's typeset cards) ---------- */
 .pcard {
   position: relative; background: #fff; border-radius: 2px;
-  box-shadow: 0 1px 2px rgba(68, 43, 63, .10), 0 6px 18px rgba(68, 43, 63, .10);
+  box-shadow: 0 1px 2px rgba(20, 23, 27, .10), 0 6px 18px rgba(20, 23, 27, .10);
   padding: 20px 22px 18px; font-family: var(--serif); color: #1d1a1c;
 }
 .pcard h3 { font-weight: 700; font-size: 19px; line-height: 1.2; letter-spacing: -.005em; padding-right: 48px; }
@@ -500,7 +500,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .fx-rel { margin-top: auto; padding-top: 20px; display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; font-size: 15px; }
 .fx-rel > span { font: 700 11px/1 var(--serif); letter-spacing: .08em; text-transform: uppercase; }
 .fx-rel ul { display: flex; flex-wrap: wrap; gap: 4px 18px; }
-.fx-rel button { text-decoration: underline; text-decoration-color: rgba(68, 43, 63, .35); text-underline-offset: 3px; }
+.fx-rel button { text-decoration: underline; text-decoration-color: rgba(20, 23, 27, .35); text-underline-offset: 3px; }
 .fx-rel button:hover { color: var(--accent); text-decoration-color: currentColor; }
 .fx-card.flip { animation: fxin .35s cubic-bezier(.2,.8,.2,1); }
 @keyframes fxin { from { opacity: .3; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -668,7 +668,7 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
    Homepage overhaul: color chapters
    ========================================================= */
 :root {
-  --plum: #442b3f; --plum-deep: #2e1c2b;
+  --plum: #1a1d22; --plum-deep: #14171b;
   --saffron: #f2b441; --teal: #1e6a6e; --lavender: #ddd2f1;
   --sage: #d3e3c8; --coral: #e8775a; --cream: #fcf6ec;
 }
@@ -933,12 +933,12 @@ a.launch:hover { color: var(--cream); transform: translateY(-2px); box-shadow: 0
 
 /* ---------- download page: the logo and the link, on a stack of cards ---------- */
 .get { min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 40px 24px; overflow: hidden;
-  background: radial-gradient(90% 80% at 50% 0%, #5d3a56 0%, var(--plum) 45%, var(--plum-deep) 100%); }
+  background: radial-gradient(90% 80% at 50% 0%, #22262c 0%, var(--plum) 45%, var(--plum-deep) 100%); }
 .get-stack { position: relative; width: min(560px, 86vw); aspect-ratio: 5 / 3; }
 .get-stack::before, .get-stack::after, .get-card { position: absolute; inset: 0; border-radius: 8px; box-shadow: 0 24px 60px rgba(0,0,0,.34); }
 .get-stack::before, .get-stack::after { content: ""; transition: transform .45s cubic-bezier(.2,.8,.2,1); }
-.get-stack::before { background: var(--saffron); transform: rotate(-6deg) translate(-10px, 8px); }
-.get-stack::after { background: var(--lavender); transform: rotate(4deg) translate(9px, 4px); }
+.get-stack::before { background: #d8d0c2; transform: rotate(-6deg) translate(-10px, 8px); }
+.get-stack::after { background: #e4dccf; transform: rotate(4deg) translate(9px, 4px); }
 .get-card { z-index: 1; display: grid; grid-template-rows: 47% 53%; place-items: center; overflow: hidden;
   background: linear-gradient(rgba(232,119,90,.8), rgba(232,119,90,.8)) 0 47% / 100% 2px no-repeat,
     repeating-linear-gradient(transparent 0 calc(25% - 1px), rgba(30,106,110,.16) calc(25% - 1px) 25%) 0 100% / 100% 53% no-repeat, var(--card); }
@@ -952,11 +952,14 @@ a.launch:hover { color: var(--cream); transform: translateY(-2px); box-shadow: 0
 
 /* ---------- the guide on a dark page, so its pictures stand out ---------- */
 body.dark {
-  --paper: #1b1519; --paper-deep: #2b2228; --card: #241c21; --ink: #f0e8e3; --ink-soft: #d3c8cb; --muted: #a3969d;
-  --rule: #3a2f36; --accent: #e8b75c; --accent-deep: #f2c673;
+  --paper: #14171b; --paper-deep: #22262c; --card: #1a1d22; --ink: #ebe4d8; --ink-soft: #c9c3b9; --muted: #9a958c;
+  --rule: #2e3339; --accent: #f3cf62; --accent-deep: #f7dc8a;
   --shadow: 0 0 0 1px rgba(255, 255, 255, .05); color-scheme: dark;
 }
-html:has(body.dark) { background: #1b1519; }
+html:has(body.dark) { background: #14171b; }
 .dark a { text-decoration-color: rgba(240, 232, 227, .4); }
-.dark .site-header { background: rgba(27, 21, 25, .9); }
+.dark .site-header { background: rgba(20, 23, 27, .92); }
 .dark .window { box-shadow: 0 0 0 1px rgba(255, 255, 255, .08), 0 24px 60px rgba(0, 0, 0, .5); }
+
+.dark .btn { background: #ebe4d8; color: #14171b; }
+.dark .btn:hover { background: #fff; color: #14171b; }
