@@ -79,6 +79,33 @@
   .yours .wrap > div { grid-template-columns: 1fr; gap: 32px; }
 }
 
+/* Numbered cards that branch, and links across them */
+.connect-head { text-align: center; max-width: 720px; margin: 0 auto 56px; }
+.connect-head h2 { font-size: clamp(34px, 5vw, 60px); }
+.connect-head p { font-size: 21px; color: var(--bone-soft); margin-top: 18px; }
+.web { display: block; width: 100%; height: auto; overflow: visible; }
+.web-tall { display: none; }
+.web-tree path { fill: none; stroke: #8d8a83; stroke-width: 2; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset .7s ease var(--d); }
+.web-links path { fill: none; stroke: var(--mark); stroke-width: 2.5; stroke-dasharray: 7 7; opacity: 0; transition: opacity .8s ease 2s; }
+.web-card { opacity: 0; transition: opacity .5s ease var(--d); }
+.web-card rect { fill: #fffefb; }
+.web-card path { stroke: #dc9c8c; }
+.web-card text { font: 16px var(--serif); fill: #1a1d22; }
+.web-card .web-n { font: 600 13px var(--sans); fill: #a93b2a; }
+.drawn .web-tree path { stroke-dashoffset: 0; }
+.drawn .web-card, .drawn .web-links path { opacity: 1; }
+.web-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 36px; margin-top: 52px; font: 15px var(--sans); color: var(--bone-soft); }
+.web-key i { display: inline-block; width: 30px; border-top: 2px solid #8d8a83; vertical-align: middle; margin-right: 10px; }
+.web-key .dash { border-top: 2.5px dashed var(--mark); }
+.connect-more { text-align: center; margin: 26px 0 0; }
+@media (max-width: 860px) {
+  .connect-head { text-align: left; margin-bottom: 40px; }
+  .web-wide { display: none; } .web-tall { display: block; max-width: 440px; margin: 0 auto; }
+  .web-key { justify-content: flex-start; flex-direction: column; margin-top: 36px; }
+  .connect-more { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) { .web-tree path, .web-links path, .web-card { transition: none; } }
+
 /* Scattered notes gather beside the draft (gather.js) */
 .home .gather { background: var(--paper-deep); padding: 0; height: 460vh; }
 .g-pin { position: sticky; top: 0; height: 100vh; height: 100svh; padding: 96px 24px 28px; display: flex; flex-direction: column; overflow: hidden; }

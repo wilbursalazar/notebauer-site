@@ -1,5 +1,5 @@
 {
-  "version": "1.0.54",
-  "notes": "Better card search: any words, in any order, best match first, and small spelling slips are forgiven. A new mallet logo, in the menu bar too.",
+  "version": "1.0.61",
+  "notes": "Turn a passage into its own card, right-click a misspelled word to fix it, and undo with Cmd-Z or Ctrl-Z in Maps and Debate. A tidier Exposition list, a new logo, and ebooks with highlights no longer slow the app down.",
   "url": "https://notebauer.com/#download"
 }
