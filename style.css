@@ -308,6 +308,8 @@ figcaption { font: 14px/1.5 var(--sans); color: var(--muted); margin-top: 14px; 
 .epi cite { font: 15px/1.4 var(--sans); color: var(--muted); }
 .prose .keys td:first-child { font-style: normal; white-space: normal; }
 .prose .keys td:last-child { text-align: right; white-space: nowrap; }
+.keys-jump { font: 15px/1.4 var(--sans); display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 8px; }
+.prose .keys kbd { font-family: var(--sans); display: inline-block; min-width: 1.9em; text-align: center; margin-left: 4px; }
 .faq dt { font-weight: 600; margin-top: 18px; }
 .faq dd { margin: 4px 0 0; }
 
