@@ -242,15 +242,10 @@ a.tile:hover { transform: translateY(-4px); color: inherit; }
 
 /* What will you write? */
 .home .make { background: var(--paper-deep); padding: 104px 0; }
-.make .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 .32em; font-size: clamp(36px, 5vw, 60px); }
-.make h2 { font-size: 1em; line-height: 1.3; }
-.make ul { list-style: none; margin: 0; padding: 0; }
-.make li a { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 28px; text-decoration: none; }
-.make b { font-weight: normal; line-height: 1.3; letter-spacing: -.025em; }
-.make b span { background: linear-gradient(var(--mark), var(--mark)) 0 62% / 0 78% no-repeat; padding: 0 .1em; margin: 0 -.1em; transition: background-size .35s cubic-bezier(.3, .7, .3, 1); }
-.make li a:hover b span, .make li a:focus-visible b span { background-size: 100% 78%; }
-.make small { font: 16px/1.4 var(--sans); color: var(--ink-soft); }
-.make li a:hover small { color: var(--ink); }
-.make-all { display: inline-block; margin-top: 34px; font: 600 16px/1.4 var(--sans); }
-@media (max-width: 800px) { .home .make { padding: 72px 0; } .make .wrap { grid-template-columns: minmax(0, 1fr); } .make li { padding: 0 0 16px; } .make li a { display: block; } .make small { display: block; font-size: 15px; letter-spacing: -.01em; } }
-@media (prefers-reduced-motion: reduce) { .make b span { transition: none; } }
+.make h2 { font-size: clamp(36px, 5vw, 60px); margin-bottom: 22px; }
+.make p { margin: 0; font-size: clamp(27px, 3.6vw, 43px); line-height: 1.5; letter-spacing: -.02em; text-wrap: balance; }
+.make p span { white-space: nowrap; }
+.make a { color: var(--ink); text-decoration-thickness: 1.5px; text-underline-offset: 7px; background: linear-gradient(var(--mark), var(--mark)) 0 60% / 0 76% no-repeat; padding: 0 .1em; margin: 0 -.1em; transition: background-size .35s cubic-bezier(.3, .7, .3, 1); }
+.make a:hover, .make a:focus-visible { background-size: 100% 76%; text-decoration-color: transparent; }
+@media (max-width: 800px) { .home .make { padding: 72px 0; } }
+@media (prefers-reduced-motion: reduce) { .make a { transition: none; } }

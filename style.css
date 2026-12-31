@@ -966,3 +966,6 @@ html:has(body.dark) { background: #14171b; }
 
 /* Three tabs on a phone: the mark alone stands for the name */
 @media (max-width: 480px) { .site-header .brand img { width: 32px; height: 32px; object-fit: cover; object-position: left; } .site-header .wrap { gap: 14px; } }
+@media (max-width: 480px) { .site-header .nav a { white-space: nowrap; } }
+@media (max-width: 380px) { .site-header .wrap { padding: 0 16px; gap: 10px; } .site-header .nav { gap: 11px; font-size: 14px; } .site-header .btn.small { padding: 9px 11px; font-size: 13px; } }
+@media (max-width: 340px) { .site-header .wrap { padding: 0 12px; gap: 8px; } .site-header .brand { flex: none; } .site-header .nav { gap: 9px; font-size: 13px; } }
