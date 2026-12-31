@@ -963,3 +963,6 @@ html:has(body.dark) { background: #14171b; }
 
 .dark .btn { background: #ebe4d8; color: #14171b; }
 .dark .btn:hover { background: #fff; color: #14171b; }
+
+/* Three tabs on a phone: the mark alone stands for the name */
+@media (max-width: 480px) { .site-header .brand img { width: 32px; height: 32px; object-fit: cover; object-position: left; } .site-header .wrap { gap: 14px; } }
