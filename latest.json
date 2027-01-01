@@ -1,5 +1,5 @@
 {
-  "version": "1.0.61",
-  "notes": "Turn a passage into its own card, right-click a misspelled word to fix it, and undo with Cmd-Z or Ctrl-Z in Maps and Debate. A tidier Exposition list, a new logo, and ebooks with highlights no longer slow the app down.",
+  "version": "1.0.63",
+  "notes": "Color-code your manuscripts, chapters and documents: right-click one in Exposition and choose Colour. Cmd-K or Ctrl-K adds a web link again, and Option-Cmd-Down or Alt-Ctrl-Down continues a Zettel while you type.",
   "url": "https://notebauer.com/#download"
 }
